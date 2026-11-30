@@ -1,8 +1,8 @@
-
 "use client";
 
 import { useRouter } from "next/navigation";
 import { requireLogin } from "../utils/auth";
+import Link from "next/link";
 
 export default function Trending() {
   const router = useRouter();
@@ -16,7 +16,6 @@ export default function Trending() {
 
   return (
     <div className="text-white">
-
       {/* Section title */}
       <div className="flex items-center justify-between mb-5">
         <h1 className="text-2xl font-bold">Trending songs</h1>
@@ -28,7 +27,6 @@ export default function Trending() {
 
       {/* Song cards */}
       <div className="grid grid-cols-5 gap-5">
-
         {/* Song 1 */}
         <div
           onClick={() => handleSongClick("KYGM")}
@@ -55,7 +53,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">KYGM</p>
-          <p className="text-gray-400 text-sm mt-1">The Ridleys</p>
+          <Link
+            href="/artistprofile/the-ridleys"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            The Ridleys
+          </Link>
         </div>
 
         {/* Song 2 */}
@@ -84,7 +88,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Isa lang</p>
-          <p className="text-gray-400 text-sm mt-1">Arthur Nery</p>
+          <Link
+            href="/artistprofile/arthur-nery"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            Arthur Nery
+          </Link>
         </div>
 
         {/* Song 3 */}
@@ -113,7 +123,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Lover</p>
-          <p className="text-gray-400 text-sm mt-1">Taylor Swift</p>
+          <Link
+            href="/artistprofile/taylor-swift"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            Taylor Swift
+          </Link>
         </div>
 
         {/* Song 4 */}
@@ -142,7 +158,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Hate that I made you love me</p>
-          <p className="text-gray-400 text-sm mt-1">Ariana Grande</p>
+          <Link
+            href="/artistprofile/ariana-grande"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            Ariana Grande
+          </Link>
         </div>
 
         {/* Song 5 */}
@@ -171,7 +193,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Ako ang bagyo</p>
-          <p className="text-gray-400 text-sm mt-1">SHEAN</p>
+          <Link
+            href="/artistprofile/shean"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            SHEAN
+          </Link>
         </div>
 
         {/* Song 6 */}
@@ -200,7 +228,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Totoong tayo</p>
-          <p className="text-gray-400 text-sm mt-1">Jin DC</p>
+          <Link
+            href="/artistprofile/jin-dc"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            Jin DC
+          </Link>
         </div>
 
         {/* Song 7 */}
@@ -229,7 +263,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">The Cure</p>
-          <p className="text-gray-400 text-sm mt-1">Olivia Rodrigo</p>
+          <Link
+            href="/artistprofile/olivia-rodrigo"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            Olivia Rodrigo
+          </Link>
         </div>
 
         {/* Song 8 */}
@@ -258,7 +298,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Stop The Wedding!</p>
-          <p className="text-gray-400 text-sm mt-1">Ashe</p>
+          <Link
+            href="/artistprofile/ashe"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            Ashe
+          </Link>
         </div>
 
         {/* Song 9 */}
@@ -287,7 +333,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Kalapastangan</p>
-          <p className="text-gray-400 text-sm mt-1">fitterkarma</p>
+          <Link
+            href="/artistprofile/fitterkarma"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            fitterkarma
+          </Link>
         </div>
 
         {/* Song 10 */}
@@ -316,7 +368,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Multo</p>
-          <p className="text-gray-400 text-sm mt-1">Cup of Joe</p>
+          <Link
+            href="/artistprofile/cup-of-joe"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            Cup of Joe
+          </Link>
         </div>
 
         {/* Song 11 */}
@@ -345,7 +403,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Umaasa</p>
-          <p className="text-gray-400 text-sm mt-1">Calein</p>
+          <Link
+            href="/artistprofile/calein"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            Calein
+          </Link>
         </div>
 
         {/* Song 12 */}
@@ -374,7 +438,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Palagi</p>
-          <p className="text-gray-400 text-sm mt-1">TJ Monterde</p>
+          <Link
+            href="/artistprofile/tj-monterde"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            TJ Monterde
+          </Link>
         </div>
 
         {/* Song 13 */}
@@ -403,7 +473,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Closer</p>
-          <p className="text-gray-400 text-sm mt-1">GEHLEE</p>
+          <Link
+            href="/artistprofile/gehlee"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            GEHLEE
+          </Link>
         </div>
 
         {/* Song 14 */}
@@ -432,7 +508,13 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Like Jennie</p>
-          <p className="text-gray-400 text-sm mt-1">JENNIE</p>
+          <Link
+            href="/artistprofile/jennie"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            JENNIE
+          </Link>
         </div>
 
         {/* Song 15 */}
@@ -461,9 +543,14 @@ export default function Trending() {
             </button>
           </div>
           <p className="font-bold">Jump</p>
-          <p className="text-gray-400 text-sm mt-1">BLACKPINK</p>
+          <Link
+            href="/artistprofile/blackpink"
+            onClick={(e) => e.stopPropagation()}
+            className="text-gray-400 text-sm mt-1 hover:text-white hover:underline block"
+          >
+            BLACKPINK
+          </Link>
         </div>
-
       </div>
     </div>
   );

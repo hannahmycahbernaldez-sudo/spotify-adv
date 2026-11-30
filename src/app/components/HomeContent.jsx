@@ -1,6 +1,8 @@
 
 "use client";
 
+import Link from "next/link";
+
 export default function HomeContent() {
   const categories = ["All", "Music", "Podcasts", "Audiobooks"];
 
@@ -187,7 +189,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Bruno Mars</p>
+            <Link
+              href="/artistprofile/bruno-mars"
+              className="font-bold truncate hover:underline block"
+            >
+              Bruno Mars
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -207,7 +214,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Rosé</p>
+            <Link
+              href="/artistprofile/rose"
+              className="font-bold truncate hover:underline block"
+            >
+              Rosé
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -227,7 +239,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Billie Eilish</p>
+            <Link
+              href="/artistprofile/billie-eilish"
+              className="font-bold truncate hover:underline block"
+            >
+              Billie Eilish
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -247,7 +264,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Sombr</p>
+            <Link
+              href="/artistprofile/sombr"
+              className="font-bold truncate hover:underline block"
+            >
+              Sombr
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -267,7 +289,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Sza</p>
+            <Link
+              href="/artistprofile/sza"
+              className="font-bold truncate hover:underline block"
+            >
+              Sza
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -287,7 +314,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Drake</p>
+            <Link
+              href="/artistprofile/drake"
+              className="font-bold truncate hover:underline block"
+            >
+              Drake
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -308,7 +340,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Cup of Joe</p>
+            <Link
+              href="/artistprofile/cup-of-joe"
+              className="font-bold truncate hover:underline block"
+            >
+              Cup of Joe
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -329,7 +366,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Olivia Rodrigo</p>
+            <Link
+              href="/artistprofile/olivia-rodrigo"
+              className="font-bold truncate hover:underline block"
+            >
+              Olivia Rodrigo
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -350,7 +392,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">SHEAN</p>
+            <Link
+              href="/artistprofile/shean"
+              className="font-bold truncate hover:underline block"
+            >
+              SHEAN
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -371,7 +418,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">fitterkarma</p>
+            <Link
+              href="/artistprofile/fitterkarma"
+              className="font-bold truncate hover:underline block"
+            >
+              fitterkarma
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -392,7 +444,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Silent Sanctuary</p>
+            <Link
+              href="/artistprofile/silent-sanctuary"
+              className="font-bold truncate hover:underline block"
+            >
+              Silent Sanctuary
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
@@ -413,7 +470,12 @@ export default function HomeContent() {
               </button>
             </div>
 
-            <p className="font-bold truncate">Tj Monterde</p>
+            <Link
+              href="/artistprofile/tj-monterde"
+              className="font-bold truncate hover:underline block"
+            >
+              Tj Monterde
+            </Link>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 

@@ -2,6 +2,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { requireLogin } from "../utils/auth";
 
 export default function PopularArtists() {
@@ -55,7 +56,13 @@ export default function PopularArtists() {
             </button>
           </div>
 
-          <p className="font-bold truncate">Cup of Joe</p>
+          <Link
+            href="/artistprofile/cup-of-joe"
+            onClick={(e) => e.stopPropagation()}
+            className="font-bold truncate hover:underline block"
+          >
+            Cup of Joe
+          </Link>
           <p className="text-gray-400 text-sm mt-1">Artist</p>
         </div>
 
@@ -85,7 +92,13 @@ export default function PopularArtists() {
             </button>
           </div>
 
-          <p className="font-bold truncate">Jennie Kim</p>
+          <Link
+            href="/artistprofile/jennie"
+            onClick={(e) => e.stopPropagation()}
+            className="font-bold truncate hover:underline block"
+          >
+            Jennie Kim
+          </Link>
           <p className="text-gray-400 text-sm mt-1">Artist</p>
         </div>
 
@@ -115,7 +128,13 @@ export default function PopularArtists() {
             </button>
           </div>
 
-          <p className="font-bold truncate">Taylor Swift</p>
+          <Link
+            href="/artistprofile/taylor-swift"
+            onClick={(e) => e.stopPropagation()}
+            className="font-bold truncate hover:underline block"
+          >
+            Taylor Swift
+          </Link>
           <p className="text-gray-400 text-sm mt-1">Artist</p>
         </div>
 
@@ -145,7 +164,13 @@ export default function PopularArtists() {
             </button>
           </div>
 
-          <p className="font-bold truncate">Niki</p>
+          <Link
+            href="/artistprofile/niki"
+            onClick={(e) => e.stopPropagation()}
+            className="font-bold truncate hover:underline block"
+          >
+            Niki
+          </Link>
           <p className="text-gray-400 text-sm mt-1">Artist</p>
         </div>
 
@@ -175,7 +200,13 @@ export default function PopularArtists() {
             </button>
           </div>
 
-          <p className="font-bold truncate">Ariana Grande</p>
+          <Link
+            href="/artistprofile/ariana-grande"
+            onClick={(e) => e.stopPropagation()}
+            className="font-bold truncate hover:underline block"
+          >
+            Ariana Grande
+          </Link>
           <p className="text-gray-400 text-sm mt-1">Artist</p>
         </div>
 
