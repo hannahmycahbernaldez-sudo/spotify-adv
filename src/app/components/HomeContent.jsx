@@ -1,10 +1,11 @@
 
 "use client";
 
-import Link from "next/link";
+import { useRouter } from "next/navigation";
 
 export default function HomeContent() {
   const categories = ["All", "Music", "Podcasts", "Audiobooks"];
+  const router = useRouter();
 
   return (
     <div className="text-white min-h-screen">
@@ -89,9 +90,7 @@ export default function HomeContent() {
                 />
 
                 <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                  <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                    <path d="M7 4.5v15l12-7.5z" />
-                  </svg>
+                  ▶
                 </button>
               </div>
 
@@ -114,9 +113,7 @@ export default function HomeContent() {
                 />
 
                 <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                  <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                    <path d="M7 4.5v15l12-7.5z" />
-                  </svg>
+                  ▶
                 </button>
               </div>
 
@@ -139,9 +136,7 @@ export default function HomeContent() {
                 />
 
                 <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                  <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                    <path d="M7 4.5v15l12-7.5z" />
-                  </svg>
+                  ▶
                 </button>
               </div>
 
@@ -173,314 +168,127 @@ export default function HomeContent() {
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
 
-          {/* Artist 1 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 1 - Bruno Mars */}
+          <div onClick={() => router.push("/artistprofile/bruno-mars")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/bruno.png"
-                alt="Bruno Mars"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/bruno.png" alt="Bruno Mars" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/bruno-mars"
-              className="font-bold truncate hover:underline block"
-            >
-              Bruno Mars
-            </Link>
+            <p className="font-bold truncate">Bruno Mars</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-          {/* Artist 2 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 2 - Rosé */}
+          <div onClick={() => router.push("/artistprofile/rose")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/rose.png"
-                alt="Rosé"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/rose.png" alt="Rosé" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/rose"
-              className="font-bold truncate hover:underline block"
-            >
-              Rosé
-            </Link>
+            <p className="font-bold truncate">Rosé</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-          {/* Artist 3 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 3 - Billie Eilish */}
+          <div onClick={() => router.push("/artistprofile/billie-eilish")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/billie.png"
-                alt="Billie Eilish"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/billie.png" alt="Billie Eilish" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/billie-eilish"
-              className="font-bold truncate hover:underline block"
-            >
-              Billie Eilish
-            </Link>
+            <p className="font-bold truncate">Billie Eilish</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-          {/* Artist 4 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 4 - Sombr */}
+          <div onClick={() => router.push("/artistprofile/sombr")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/sombr.png"
-                alt="Sombr"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/sombr.png" alt="Sombr" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/sombr"
-              className="font-bold truncate hover:underline block"
-            >
-              Sombr
-            </Link>
+            <p className="font-bold truncate">Sombr</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-          {/* Artist 5 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 5 - SZA */}
+          <div onClick={() => router.push("/artistprofile/sza")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/sza.png"
-                alt="Sza"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/sza.png" alt="SZA" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/sza"
-              className="font-bold truncate hover:underline block"
-            >
-              Sza
-            </Link>
+            <p className="font-bold truncate">SZA</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-          {/* Artist 6 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 6 - Drake */}
+          <div onClick={() => router.push("/artistprofile/drake")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/drake.png"
-                alt="Drake"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/drake.png" alt="Drake" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/drake"
-              className="font-bold truncate hover:underline block"
-            >
-              Drake
-            </Link>
+            <p className="font-bold truncate">Drake</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-
-              {/* Artist 7 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 7 - Cup of Joe */}
+          <div onClick={() => router.push("/artistprofile/cup-of-joe")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/joe.png"
-                alt="Cup of Joe"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/joe.png" alt="Cup of Joe" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/cup-of-joe"
-              className="font-bold truncate hover:underline block"
-            >
-              Cup of Joe
-            </Link>
+            <p className="font-bold truncate">Cup of Joe</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-
-              {/* Artist 8 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 8 - Olivia Rodrigo */}
+          <div onClick={() => router.push("/artistprofile/olivia-rodrigo")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/rodrigo.png"
-                alt="Olivia Rodrigo"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/rodrigo.png" alt="Olivia Rodrigo" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/olivia-rodrigo"
-              className="font-bold truncate hover:underline block"
-            >
-              Olivia Rodrigo
-            </Link>
+            <p className="font-bold truncate">Olivia Rodrigo</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-
-          {/* Artist 9 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 9 - SHEAN */}
+          <div onClick={() => router.push("/artistprofile/shean")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/SHEAN.png"
-                alt="SHEAN"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/SHEAN.png" alt="SHEAN" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/shean"
-              className="font-bold truncate hover:underline block"
-            >
-              SHEAN
-            </Link>
+            <p className="font-bold truncate">SHEAN</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-
-              {/* Artist 10 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 10 - fitterkarma */}
+          <div onClick={() => router.push("/artistprofile/fitterkarma")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/f.png"
-                alt="fitterkarma"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/f.png" alt="fitterkarma" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/fitterkarma"
-              className="font-bold truncate hover:underline block"
-            >
-              fitterkarma
-            </Link>
+            <p className="font-bold truncate">fitterkarma</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-
-              {/* Artist 11 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 11 - Silent Sanctuary */}
+          <div onClick={() => router.push("/artistprofile/silent-sanctuary")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/ss.png"
-                alt="Silent Sanctuary"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/ss.png" alt="Silent Sanctuary" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/silent-sanctuary"
-              className="font-bold truncate hover:underline block"
-            >
-              Silent Sanctuary
-            </Link>
+            <p className="font-bold truncate">Silent Sanctuary</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
-
-              {/* Artist 12 */}
-          <div className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
+          {/* Artist 12 - TJ Monterde */}
+          <div onClick={() => router.push("/artistprofile/tj-monterde")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
             <div className="relative mb-3">
-              <img
-                src="/tj.png"
-                alt="Tj Monterde"
-                className="w-full aspect-square object-cover rounded-full shadow-lg"
-              />
-
-              <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                <svg viewBox="0 0 24 24" className="w-6 h-6 fill-current ml-1">
-                  <path d="M7 4.5v15l12-7.5z" />
-                </svg>
-              </button>
+              <img src="/tj.png" alt="TJ Monterde" className="w-full aspect-square object-cover rounded-full shadow-lg" />
+              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
             </div>
-
-            <Link
-              href="/artistprofile/tj-monterde"
-              className="font-bold truncate hover:underline block"
-            >
-              Tj Monterde
-            </Link>
+            <p className="font-bold truncate">TJ Monterde</p>
             <p className="text-sm text-gray-400 mt-1">Artist</p>
           </div>
 
         </div>
-        
       </section>
 
     </div>

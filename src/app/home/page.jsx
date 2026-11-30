@@ -1,10 +1,9 @@
-import HomeShell from "../components/HomeShell";
-import RequireAuth from "../components/RequireAuth";
+import HomeContent from "../components/HomeContent";
 
 export default function Home() {
   return (
-    <RequireAuth>
-      <HomeShell />
-    </RequireAuth>
+    <main className="min-h-screen bg-black text-white p-6">
+      <HomeContent />
+    </main>
   );
 }
