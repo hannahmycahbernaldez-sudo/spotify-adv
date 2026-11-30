@@ -1,0 +1,300 @@
+.page {
+  min-height: 100vh;
+  background: #121212;
+  color: #fff;
+}
+
+.navbar {
+  display: flex;
+  height: 68px;
+  align-items: center;
+  padding: 0 max(7vw, 24px);
+  background: #050505;
+  color: white;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-left: auto;
+  margin-right: 32px;
+}
+
+.navLinks a,
+.loginLink {
+  color: #f5f5f5;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navLinks a:hover,
+.loginLink:hover {
+  color: #1ed760;
+}
+
+.hero {
+  display: grid;
+  min-height: 265px;
+  place-items: center;
+  padding: 42px 24px;
+  background:
+    linear-gradient(90deg, rgb(0 0 0 / 68%), rgb(0 0 0 / 35%) 52%, rgb(0 0 0 / 62%)),
+    url("/taylor.png") center 38% / cover no-repeat;
+  color: white;
+  text-align: center;
+}
+
+.heroContent {
+  max-width: 720px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #1ed760;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero .eyebrow {
+  color: #a4f5c1;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.heroContent > p:last-child {
+  margin: 12px 0 0;
+  color: #e5f6ec;
+  font-size: 16px;
+}
+
+.content {
+  width: min(100% - 40px, 1040px);
+  margin: 0 auto;
+  padding: 54px 0 64px;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.sectionHeading h2,
+.faqSection h2 {
+  margin: 0;
+  font-size: clamp(23px, 3vw, 30px);
+  letter-spacing: -0.035em;
+}
+
+.sectionHeading > svg {
+  width: 31px;
+  height: 31px;
+  color: #128447;
+}
+
+.topicGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.topicCard {
+  display: flex;
+  min-height: 215px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 22px;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  background: #1d1d1d;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 18%);
+}
+
+.topicIcon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 50%;
+  background: #173c27;
+  color: #1ed760;
+}
+
+.topicIcon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.topicCard h3 {
+  margin: 16px 0 6px;
+  font-size: 17px;
+}
+
+.topicCard p {
+  margin: 0 0 18px;
+  color: #b3b3b3;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.topicCard > a,
+.faqItem > a,
+.faqItem > p a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: auto;
+  color: #1ed760;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.topicCard > a:hover,
+.faqItem > a:hover {
+  text-decoration: underline;
+}
+
+.topicCard > a svg,
+.faqItem > a svg {
+  width: 15px;
+  height: 15px;
+}
+
+.faqSection {
+  margin-top: 58px;
+}
+
+.faqList {
+  margin-top: 18px;
+  border-top: 1px solid #333;
+}
+
+.faqItem {
+  padding: 18px 4px;
+  border-bottom: 1px solid #333;
+}
+
+.faqItem summary {
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.faqItem summary:hover {
+  color: #1ed760;
+}
+
+.faqItem > p {
+  margin: 12px 0 10px;
+  color: #b3b3b3;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 48px;
+  padding: 26px 30px;
+  border-radius: 14px;
+  background: #242424;
+}
+
+.contact h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.contact p {
+  margin: 0;
+  color: #b3b3b3;
+  font-size: 14px;
+}
+
+.contact > a {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: #14843e;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact > a:hover {
+  background: #0c6a30;
+}
+
+.contact > a svg {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    height: 60px;
+    padding: 0 18px;
+  }
+
+  .navLinks {
+    gap: 16px;
+    margin-right: 0;
+  }
+
+  .navLinks a,
+  .loginLink {
+    font-size: 12px;
+  }
+
+  .content {
+    width: min(100% - 32px, 520px);
+    padding-top: 38px;
+  }
+
+  .topicGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .topicCard {
+    min-height: 190px;
+  }
+
+  .contact {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 24px;
+  }
+}

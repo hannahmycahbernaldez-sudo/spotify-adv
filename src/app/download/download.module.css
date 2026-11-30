@@ -1,0 +1,365 @@
+.page {
+  min-height: 100vh;
+  background: #fff;
+  color: #121212;
+}
+
+.announcement {
+  display: flex;
+  min-height: 32px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: #1473e6;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.announcement a {
+  position: absolute;
+  right: 24px;
+  color: white;
+  font-size: 20px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 max(6vw, 24px);
+  background: #050505;
+  color: white;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  margin-left: auto;
+  margin-right: 32px;
+}
+
+.navLinks a,
+.profileLink {
+  color: #f5f5f5;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navLinks a:hover,
+.profileLink:hover {
+  color: #1ed760;
+}
+
+.hero {
+  display: grid;
+  min-height: 430px;
+  place-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgb(8 8 8 / 78%), rgb(8 8 8 / 42%) 54%, rgb(8 8 8 / 56%)),
+    linear-gradient(0deg, rgb(0 0 0 / 25%), transparent),
+    url("/ariana.png") center 42% / cover,
+    #30231f;
+  color: white;
+  text-align: center;
+}
+
+.heroContent {
+  max-width: 700px;
+  padding: 64px 24px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #b7f5cb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.heroDescription {
+  margin: 12px 0 26px;
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 600;
+}
+
+.storeButton {
+  display: inline-flex;
+  min-height: 62px;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  text-align: left;
+  text-decoration: none;
+  transition: transform 150ms ease, background 150ms ease;
+}
+
+.storeButton:hover {
+  transform: scale(1.03);
+  background: #242424;
+}
+
+.storeIcon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  color: #1ed760;
+}
+
+.storeIcon svg {
+  width: 27px;
+  height: 27px;
+}
+
+.storeButton > span:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.storeCaption {
+  font-size: 11px;
+}
+
+.storeButton strong {
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+.directLink {
+  display: block;
+  width: fit-content;
+  margin: 12px auto 0;
+  color: #c6b7ff;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.mobileSection {
+  display: flex;
+  min-height: 205px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 36px 20px;
+  text-align: center;
+}
+
+.mobileIntro h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  letter-spacing: -0.03em;
+}
+
+.mobileIntro p {
+  margin: 0;
+  color: #4b4b4b;
+  font-size: 14px;
+}
+
+.platforms {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.platformBadge {
+  display: flex;
+  min-width: 145px;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  background: #080808;
+  color: white;
+  text-align: left;
+  text-decoration: none;
+  transition: transform 150ms ease;
+}
+
+.platformBadge:hover {
+  transform: translateY(-2px);
+}
+
+.platformBadge > svg {
+  width: 24px;
+  height: 24px;
+}
+
+.platformBadge span {
+  display: flex;
+  flex-direction: column;
+}
+
+.platformBadge small {
+  font-size: 9px;
+  line-height: 1.2;
+}
+
+.platformBadge strong {
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.promo {
+  display: flex;
+  min-height: 270px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  overflow: hidden;
+  padding: 36px max(10vw, 24px);
+  background: linear-gradient(115deg, #5412ee, #3211b9 65%, #20058b);
+  color: white;
+}
+
+.promoCopy {
+  max-width: 430px;
+}
+
+.promo h2 {
+  margin: 0 0 12px;
+  font-size: clamp(27px, 4vw, 42px);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.promoCopy > p:last-child {
+  margin: 0;
+  color: #e4d9ff;
+  font-size: 15px;
+}
+
+.albumStack {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 14px;
+  transform: rotate(-7deg);
+}
+
+.albumStack img {
+  width: clamp(95px, 13vw, 155px);
+  aspect-ratio: 1;
+  border: 5px solid rgb(255 255 255 / 84%);
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 14px 35px rgb(0 0 0 / 28%);
+}
+
+.albumStack img:nth-child(2) {
+  transform: translateY(-28px) rotate(8deg);
+}
+
+.albumStack img:nth-child(3) {
+  transform: translateY(18px) rotate(15deg);
+}
+
+@media (max-width: 640px) {
+  .announcement {
+    justify-content: flex-start;
+    padding: 0 42px 0 16px;
+    font-size: 10px;
+  }
+
+  .announcement a {
+    right: 14px;
+  }
+
+  .navbar {
+    height: 58px;
+    padding: 0 16px;
+  }
+
+  .brand {
+    font-size: 15px;
+  }
+
+  .navLinks {
+    gap: 14px;
+    margin-right: 0;
+  }
+
+  .navLinks a,
+  .profileLink {
+    font-size: 11px;
+  }
+
+  .navLinks a:first-child,
+  .profileLink {
+    display: none;
+  }
+
+  .hero {
+    min-height: 390px;
+    background-position: 47% center;
+  }
+
+  .heroContent {
+    padding: 48px 18px;
+  }
+
+  .mobileSection {
+    gap: 20px;
+  }
+
+  .platformBadge {
+    min-width: 132px;
+    padding: 8px;
+  }
+
+  .promo {
+    min-height: 350px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 24px;
+    padding: 36px 24px;
+  }
+
+  .albumStack {
+    align-self: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .storeButton,
+  .platformBadge {
+    transition: none;
+  }
+}
