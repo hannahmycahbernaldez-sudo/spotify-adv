@@ -1,22 +1,12 @@
 import Link from "next/link";
 import { ArrowRight, Crown } from "lucide-react";
+import PublicNavbar from "../components/PublicNavbar";
 import styles from "./premiumPage.module.css";
 
 export default function PremiumPage() {
   return (
     <main className={styles.page}>
-      <header className={styles.navbar}>
-        <Link href="/" className={styles.brand} aria-label="Spotify home">
-          <img src="/spotify.png" alt="" />
-          <span>Spotify</span>
-        </Link>
-        <nav className={styles.navLinks} aria-label="Main navigation">
-          <Link href="/premium" aria-current="page">Premium</Link>
-          <Link href="/support">Support</Link>
-          <Link href="/download">Download</Link>
-        </nav>
-        <Link href="/login" className={styles.profileLink}>Log in</Link>
-      </header>
+      <PublicNavbar activePage="/premium" />
 
       <div className={styles.content}>
         <section className={styles.intro}>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Apple, ArrowDownToLine, Play, Smartphone } from "lucide-react";
+import PublicNavbar from "../components/PublicNavbar";
 import styles from "./download.module.css";
 
 const platforms = [
@@ -31,18 +32,7 @@ export default function DownloadPage() {
         <Link href="/" aria-label="Close announcement">×</Link>
       </div>
 
-      <header className={styles.navbar}>
-        <Link href="/" className={styles.brand} aria-label="Spotify home">
-          <img src="/spotify.png" alt="" />
-          <span>Spotify</span>
-        </Link>
-        <nav className={styles.navLinks} aria-label="Main navigation">
-          <Link href="/premium">Premium plans</Link>
-          <Link href="/support">Support</Link>
-          <a href="#download-options" aria-current="page">Download</a>
-        </nav>
-        <Link href="/login" className={styles.profileLink}>Log in</Link>
-      </header>
+      <PublicNavbar activePage="/download" />
 
       <section className={styles.hero}>
         <div className={styles.heroContent}>

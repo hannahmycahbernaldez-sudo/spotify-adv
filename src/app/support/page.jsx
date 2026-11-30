@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, CircleHelp, Headphones, Laptop, UserRound } from "lucide-react";
+import PublicNavbar from "../components/PublicNavbar";
 import styles from "./support.module.css";
 
 const topics = [
@@ -51,17 +52,7 @@ const questions = [
 export default function SupportPage() {
   return (
     <main className={styles.page}>
-      <header className={styles.navbar}>
-        <Link href="/" className={styles.brand} aria-label="Spotify home">
-          <img src="/spotify.png" alt="" />
-          <span>Spotify</span>
-        </Link>
-        <nav className={styles.navLinks} aria-label="Main navigation">
-          <Link href="/download">Download</Link>
-          <Link href="/support" aria-current="page">Support</Link>
-        </nav>
-        <Link href="/login" className={styles.loginLink}>Log in</Link>
-      </header>
+      <PublicNavbar activePage="/support" />
 
       <section className={styles.hero}>
         <div className={styles.heroContent}>

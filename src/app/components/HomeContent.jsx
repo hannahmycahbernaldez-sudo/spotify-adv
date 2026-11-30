@@ -2,6 +2,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import ProfileMenu from "./ProfileMenu";
 
 export default function HomeContent() {
   const categories = ["All", "Music", "Podcasts", "Audiobooks"];
@@ -10,20 +11,24 @@ export default function HomeContent() {
   return (
     <div className="text-white min-h-screen">
 
-      {/* Categories */}
-      <div className="flex gap-3 mb-8 flex-wrap">
-        {categories.map((category, index) => (
-          <button
-            key={category}
-            className={`rounded-full px-4 py-2 text-sm font-semibold transition ${
-              index === 0
-                ? "bg-white text-black"
-                : "bg-[#242424] text-white hover:bg-[#333333]"
-            }`}
-          >
-            {category}
-          </button>
-        ))}
+      {/* Categories and profile */}
+      <div className="mb-8 flex flex-wrap items-start justify-between gap-4">
+        <div className="flex min-w-0 flex-1 flex-wrap gap-3">
+          {categories.map((category, index) => (
+            <button
+              key={category}
+              className={`rounded-full px-4 py-2 text-sm font-semibold transition ${
+                index === 0
+                  ? "bg-white text-black"
+                  : "bg-[#242424] text-white hover:bg-[#333333]"
+              }`}
+            >
+              {category}
+            </button>
+          ))}
+        </div>
+
+        <ProfileMenu />
       </div>
 
       {/* Getting Started and Featured Charts */}

@@ -25,53 +25,6 @@
   text-decoration: none;
 }
 
-.navbar {
-  display: flex;
-  height: 64px;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 max(6vw, 24px);
-  background: #050505;
-  color: white;
-}
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: white;
-  font-size: 17px;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.brand img {
-  width: 25px;
-  height: 25px;
-  object-fit: contain;
-}
-
-.navLinks {
-  display: flex;
-  align-items: center;
-  gap: 34px;
-  margin-left: auto;
-  margin-right: 32px;
-}
-
-.navLinks a,
-.profileLink {
-  color: #f5f5f5;
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.navLinks a:hover,
-.profileLink:hover {
-  color: #1ed760;
-}
-
 .hero {
   display: grid;
   min-height: 430px;
@@ -299,30 +252,6 @@
 
   .announcement a {
     right: 14px;
-  }
-
-  .navbar {
-    height: 58px;
-    padding: 0 16px;
-  }
-
-  .brand {
-    font-size: 15px;
-  }
-
-  .navLinks {
-    gap: 14px;
-    margin-right: 0;
-  }
-
-  .navLinks a,
-  .profileLink {
-    font-size: 11px;
-  }
-
-  .navLinks a:first-child,
-  .profileLink {
-    display: none;
   }
 
   .hero {
