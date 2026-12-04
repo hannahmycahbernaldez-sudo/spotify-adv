@@ -75,7 +75,7 @@ export default function ProfileMenu() {
   const handleLogout = () => {
     clearSession();
     setOpen(false);
-    router.push("/login");
+    router.replace("/");
   };
 
   const initials = getInitials(profile.displayName);

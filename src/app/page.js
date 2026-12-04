@@ -4,26 +4,18 @@ import Trending from "./components/Trending";
 import PopularArtists from "./components/PopularArtists";
 
 export default function Home() {
-  
   return (
-    <div className="bg-black min-h-screen flex flex-col">
-
+    <div className="flex h-screen min-h-[560px] flex-col bg-black">
       <Navbar />
 
-      <div className="flex gap-2 p-1 flex-1">
-
+      <div className="flex min-h-0 flex-1 gap-2 p-2 pt-0">
         <Sidebar />
 
-        <div className="bg-[#121212] rounded-lg flex-1 text-white p-6">
-
+        <main className="min-w-0 flex-1 overflow-y-auto rounded-lg bg-[#121212] px-10 py-6 text-white">
           <Trending />
-
           <PopularArtists />
-
-        </div>
-
+        </main>
       </div>
-
     </div>
   );
 }

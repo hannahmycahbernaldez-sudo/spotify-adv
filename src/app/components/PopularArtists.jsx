@@ -1,26 +1,27 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import { allArtists } from "../artistprofile/artistData";
 import ArtistGrid from "./ArtistGrid";
 
 export default function PopularArtists() {
   const router = useRouter();
 
   return (
-    <section className="mt-10 text-white">
-      <div className="mb-5 flex items-center justify-between">
-        <h1 className="text-2xl font-bold">Popular Artists</h1>
+    <section className="mt-16 text-white">
+      <div className="mb-5 flex items-center justify-between gap-4">
+        <h2 className="text-2xl font-bold">Popular artists</h2>
 
         <button
           type="button"
           onClick={() => router.push("/artists")}
-          className="text-sm font-bold text-gray-400 hover:text-white"
+          className="shrink-0 text-sm font-bold text-gray-400 hover:text-white"
         >
           Show all
         </button>
       </div>
 
-      <ArtistGrid layout="row" />
+      <ArtistGrid artists={allArtists} layout="row" />
     </section>
   );
 }

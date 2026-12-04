@@ -1,9 +1,12 @@
 import HomeContent from "../components/HomeContent";
+import RequireAuth from "../components/RequireAuth";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-black text-white p-6">
-      <HomeContent />
-    </main>
+    <RequireAuth>
+      <main className="min-h-screen bg-black p-6 text-white">
+        <HomeContent />
+      </main>
+    </RequireAuth>
   );
 }

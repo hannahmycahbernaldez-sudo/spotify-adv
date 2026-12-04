@@ -4,10 +4,10 @@ import { allArtists } from "../artistprofile/artistData";
 export default function ArtistGrid({ artists = allArtists, layout = "grid" }) {
   const isRow = layout === "row";
   const containerClassName = isRow
-    ? "flex gap-5 overflow-x-auto pb-4"
+    ? "spotify-scrollbar -mx-2 flex gap-6 overflow-x-auto px-2 pb-4"
     : "grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6";
   const cardClassName = isRow
-    ? "min-w-42.5 max-w-42.5 rounded-lg p-3 transition hover:bg-[#242424]"
+    ? "min-w-[182px] max-w-[182px] rounded-lg p-0 transition hover:bg-[#242424]"
     : "rounded-lg p-3 transition hover:bg-[#242424]";
 
   return (
