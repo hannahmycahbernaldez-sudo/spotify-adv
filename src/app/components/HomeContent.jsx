@@ -1,7 +1,8 @@
-
 "use client";
 
 import { useRouter } from "next/navigation";
+import ArtistGrid from "./ArtistGrid";
+import FeaturedCharts from "./FeaturedCharts";
 import ProfileMenu from "./ProfileMenu";
 
 export default function HomeContent() {
@@ -9,14 +10,13 @@ export default function HomeContent() {
   const router = useRouter();
 
   return (
-    <div className="text-white min-h-screen">
-
-      {/* Categories and profile */}
+    <div className="min-h-screen text-white">
       <div className="mb-8 flex flex-wrap items-start justify-between gap-4">
         <div className="flex min-w-0 flex-1 flex-wrap gap-3">
           {categories.map((category, index) => (
             <button
               key={category}
+              type="button"
               className={`rounded-full px-4 py-2 text-sm font-semibold transition ${
                 index === 0
                   ? "bg-white text-black"
@@ -31,33 +31,29 @@ export default function HomeContent() {
         <ProfileMenu />
       </div>
 
-      {/* Getting Started and Featured Charts */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-12">
-
-        {/* Getting Started */}
+      <div className="mb-12 grid grid-cols-1 gap-6 lg:grid-cols-12">
         <section className="lg:col-span-5">
-          <h2 className="text-2xl font-bold mb-5">
-            Getting started
-          </h2>
+          <h2 className="mb-5 text-2xl font-bold">Getting started</h2>
 
-          <div className="bg-linear-to-br from-yellow-500 via-yellow-700 to-[#332000] rounded-xl p-5 min-h-61.25 flex flex-col justify-between relative overflow-hidden hover:brightness-110 transition">
-
+          <div className="relative flex min-h-61.25 flex-col justify-between overflow-hidden rounded-xl bg-linear-to-br from-yellow-500 via-yellow-700 to-[#332000] p-5 transition hover:brightness-110">
             <div>
-              <h3 className="text-4xl font-extrabold mb-3">
-                1. Start playing
-              </h3>
-
-              <p className="text-yellow-100 text-sm md:text-base max-w-xs">
+              <h3 className="mb-3 text-4xl font-extrabold">1. Start playing</h3>
+              <p className="max-w-xs text-sm text-yellow-100 md:text-base">
                 Search, browse, and play your favorite artists and creators.
               </p>
             </div>
 
-            <div className="flex items-center gap-5 mt-6">
-              <button className="bg-[#1ed760] text-black font-bold px-5 py-2 rounded-full hover:scale-105 transition">
+            <div className="mt-6 flex items-center gap-5">
+              <button
+                type="button"
+                className="rounded-full bg-[#1ed760] px-5 py-2 font-bold text-black transition hover:scale-105"
+              >
                 Search
               </button>
-
-              <button className="text-yellow-200 font-bold text-sm hover:underline">
+              <button
+                type="button"
+                className="text-sm font-bold text-yellow-200 hover:underline"
+              >
                 Show more tips
               </button>
             </div>
@@ -65,237 +61,41 @@ export default function HomeContent() {
             <img
               src="/spotify.png"
               alt="Spotify"
-              className="absolute right-2 bottom-2 w-28 h-28 object-contain opacity-30"
+              className="absolute right-2 bottom-2 h-28 w-28 object-contain opacity-30"
             />
           </div>
         </section>
 
-        {/* Featured Charts */}
-        <section className="lg:col-span-7 min-w-0">
-
-          <div className="flex items-center justify-between mb-5">
-            <h2 className="text-2xl font-bold">
-              Featured Charts
-            </h2>
-
-            <button className="text-sm font-bold text-gray-400 hover:text-white">
+        <section className="min-w-0 lg:col-span-7">
+          <div className="mb-5 flex items-center justify-between">
+            <h2 className="text-2xl font-bold">Featured Charts</h2>
+            <button
+              type="button"
+              onClick={() => router.push("/charts")}
+              className="text-sm font-bold text-gray-400 hover:text-white"
+            >
               Show all
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-
-            {/* Chart 1 */}
-            <div className="bg-[#181818] p-3 rounded-lg hover:bg-[#282828] transition cursor-pointer group">
-              <div className="relative mb-3">
-                <img
-                  src="/topsongp.png"
-                  alt="Top Songs Philippines"
-                  className="w-full aspect-square object-cover rounded-md"
-                />
-
-                <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                  ▶
-                </button>
-              </div>
-
-              <h3 className="font-bold text-sm">
-                Top Songs Philippines
-              </h3>
-
-              <p className="text-xs text-gray-400 mt-2 line-clamp-2">
-                Your weekly update of the most played tracks in the Philippines.
-              </p>
-            </div>
-
-            {/* Chart 2 */}
-            <div className="bg-[#181818] p-3 rounded-lg hover:bg-[#282828] transition cursor-pointer group">
-              <div className="relative mb-3">
-                <img
-                  src="/top50.png"
-                  alt="Top 50 Philippines"
-                  className="w-full aspect-square object-cover rounded-md"
-                />
-
-                <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                  ▶
-                </button>
-              </div>
-
-              <h3 className="font-bold text-sm">
-                Top 50 Philippines
-              </h3>
-
-              <p className="text-xs text-gray-400 mt-2 line-clamp-2">
-                Your daily update of the most played tracks in the Philippines.
-              </p>
-            </div>
-
-            {/* Chart 3 */}
-            <div className="bg-[#181818] p-3 rounded-lg hover:bg-[#282828] transition cursor-pointer group">
-              <div className="relative mb-3">
-                <img
-                  src="/50global.png"
-                  alt="Top 50 Global"
-                  className="w-full aspect-square object-cover rounded-md"
-                />
-
-                <button className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 hover:scale-105 transition">
-                  ▶
-                </button>
-              </div>
-
-              <h3 className="font-bold text-sm">
-                Top 50 Global
-              </h3>
-
-              <p className="text-xs text-gray-400 mt-2 line-clamp-2">
-                Your daily update of the most popular tracks around the world.
-              </p>
-            </div>
-
-          </div>
+          <FeaturedCharts />
         </section>
       </div>
 
-      {/* Popular Artists */}
       <section className="mb-12">
-
-        <div className="flex items-center justify-between mb-5">
-          <h2 className="text-2xl font-bold">
-            Popular Artists
-          </h2>
-
-          <button className="text-sm font-bold text-gray-400 hover:text-white">
+        <div className="mb-5 flex items-center justify-between">
+          <h2 className="text-2xl font-bold">Popular Artists</h2>
+          <button
+            type="button"
+            onClick={() => router.push("/artists")}
+            className="text-sm font-bold text-gray-400 hover:text-white"
+          >
             Show all
           </button>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
-
-          {/* Artist 1 - Bruno Mars */}
-          <div onClick={() => router.push("/artistprofile/bruno-mars")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/bruno.png" alt="Bruno Mars" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">Bruno Mars</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 2 - Rosé */}
-          <div onClick={() => router.push("/artistprofile/rose")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/rose.png" alt="Rosé" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">Rosé</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 3 - Billie Eilish */}
-          <div onClick={() => router.push("/artistprofile/billie-eilish")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/billie.png" alt="Billie Eilish" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">Billie Eilish</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 4 - Sombr */}
-          <div onClick={() => router.push("/artistprofile/sombr")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/sombr.png" alt="Sombr" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">Sombr</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 5 - SZA */}
-          <div onClick={() => router.push("/artistprofile/sza")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/sza.png" alt="SZA" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">SZA</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 6 - Drake */}
-          <div onClick={() => router.push("/artistprofile/drake")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/drake.png" alt="Drake" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">Drake</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 7 - Cup of Joe */}
-          <div onClick={() => router.push("/artistprofile/cup-of-joe")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/joe.png" alt="Cup of Joe" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">Cup of Joe</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 8 - Olivia Rodrigo */}
-          <div onClick={() => router.push("/artistprofile/olivia-rodrigo")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/rodrigo.png" alt="Olivia Rodrigo" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">Olivia Rodrigo</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 9 - SHEAN */}
-          <div onClick={() => router.push("/artistprofile/shean")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/SHEAN.png" alt="SHEAN" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">SHEAN</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 10 - fitterkarma */}
-          <div onClick={() => router.push("/artistprofile/fitterkarma")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/f.png" alt="fitterkarma" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">fitterkarma</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 11 - Silent Sanctuary */}
-          <div onClick={() => router.push("/artistprofile/silent-sanctuary")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/ss.png" alt="Silent Sanctuary" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">Silent Sanctuary</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-          {/* Artist 12 - TJ Monterde */}
-          <div onClick={() => router.push("/artistprofile/tj-monterde")} className="p-3 rounded-lg hover:bg-[#242424] transition cursor-pointer group">
-            <div className="relative mb-3">
-              <img src="/tj.png" alt="TJ Monterde" className="w-full aspect-square object-cover rounded-full shadow-lg" />
-              <button onClick={(e) => e.stopPropagation()} className="absolute bottom-2 right-2 bg-[#1ed760] text-black w-11 h-11 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition">▶</button>
-            </div>
-            <p className="font-bold truncate">TJ Monterde</p>
-            <p className="text-sm text-gray-400 mt-1">Artist</p>
-          </div>
-
-        </div>
+        <ArtistGrid />
       </section>
-
     </div>
   );
 }

@@ -887,3 +887,5 @@ Object.assign(
     bio: "BLACKPINK are a global girl group whose new DEADLINE era highlights each member's individuality alongside the group's unmistakable chemistry.",
   }),
 );
+
+export const allArtists = Object.values(artistProfiles);
