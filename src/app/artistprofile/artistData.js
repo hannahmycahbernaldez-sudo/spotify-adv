@@ -542,6 +542,212 @@ export const artistProfiles = {
     },
     bio: "Silent Sanctuary are known for emotionally rich Filipino alternative rock, blending strings, poetry, and memorable melodies.",
   },
+    "justin-bieber": {
+    slug: "justin-bieber",
+    name: "Justin Bieber",
+    image: "/justin.png",
+    accent: "#8b765e",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Baby", "—", "3:34", "/justin.png"),
+      song("Sorry", "—", "3:20", "/justin.png"),
+      song("Love Yourself", "—", "3:53", "/justin.png"),
+    ],
+    discography: {
+      albums: [
+        release("Purpose", "2015", "Album", "/justin.png"),
+        release("Justice", "2021", "Album", "/justin.png"),
+      ],
+      singles: [
+        release("Baby", "2010", "Single", "/justin.png"),
+        release("Peaches", "2021", "Single", "/justin.png"),
+      ],
+    },
+    bio: "Justin Bieber is a Canadian singer known for pop and R&B songs such as Baby, Sorry, and Love Yourself.",
+  },
+
+  "hev-abi": {
+    slug: "hev-abi",
+    name: "Hev Abi",
+    image: "/hevabi.png",
+    accent: "#6d6258",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("WELCOME2DTQ", "—", "—", "/hevabi.png"),
+      song("ALAMAT", "—", "—", "/hevabi.png"),
+      song("Para Sa Streets", "—", "—", "/hevabi.png"),
+    ],
+    discography: {
+      albums: [],
+      singles: [
+        release("WELCOME2DTQ", "2023", "Single", "/hevabi.png"),
+        release("ALAMAT", "2023", "Single", "/hevabi.png"),
+      ],
+    },
+    bio: "Hev Abi is a Filipino rapper known for melodic hip-hop and modern OPM rap.",
+  },
+
+  "flow-g": {
+    slug: "flow-g",
+    name: "Flow G",
+    image: "/flowg.png",
+    accent: "#6c625b",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Rapstar", "—", "—", "/flowg.png"),
+      song("Araw-Araw Love", "—", "—", "/flowg.png"),
+      song("Praning", "—", "—", "/flowg.png"),
+    ],
+    discography: {
+      albums: [],
+      singles: [
+        release("Rapstar", "2023", "Single", "/flowg.png"),
+        release("Praning", "2022", "Single", "/flowg.png"),
+      ],
+    },
+    bio: "Flow G is a Filipino rapper known for his sharp delivery and catchy hip-hop songs.",
+  },
+
+  "skusta-clee": {
+    slug: "skusta-clee",
+    name: "Skusta Clee",
+    image: "/skusta.png",
+    accent: "#655b56",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Dance with You", "—", "—", "/skusta.png"),
+      song("Zebbiana", "—", "—", "/skusta.png"),
+      song("Pauwi Nako", "—", "—", "/skusta.png"),
+    ],
+    discography: {
+      albums: [],
+      singles: [
+        release("Zebbiana", "2018", "Single", "/skusta.png"),
+        release("Pauwi Nako", "2020", "Single", "/skusta.png"),
+      ],
+    },
+    bio: "Skusta Clee is a Filipino rapper and songwriter known for his melodic rap and OPM hip-hop music.",
+  },
+
+  akon: {
+    slug: "akon",
+    name: "Akon",
+    image: "/akon.png",
+    accent: "#76624f",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Lonely", "—", "3:55", "/akon.png"),
+      song("Smack That", "—", "3:32", "/akon.png"),
+      song("Right Now (Na Na Na)", "—", "4:01", "/akon.png"),
+    ],
+    discography: {
+      albums: [
+        release("Konvicted", "2006", "Album", "/akon.png"),
+        release("Freedom", "2008", "Album", "/akon.png"),
+      ],
+      singles: [
+        release("Lonely", "2005", "Single", "/akon.png"),
+        release("Right Now (Na Na Na)", "2008", "Single", "/akon.png"),
+      ],
+    },
+    bio: "Akon is a Senegalese-American singer, songwriter, and producer known for R&B, hip-hop, and pop music.",
+  },
+
+  "the-1975": {
+    slug: "the-1975",
+    name: "The 1975",
+    image: "/the1975.png",
+    accent: "#6c6872",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("About You", "—", "5:26", "/the1975.png"),
+      song("Somebody Else", "—", "5:47", "/the1975.png"),
+      song("Robbers", "—", "4:14", "/the1975.png"),
+    ],
+    discography: {
+      albums: [
+        release("Being Funny in a Foreign Language", "2022", "Album", "/the1975.png"),
+        release("I Like It When You Sleep, for You Are So Beautiful Yet So Unaware of It", "2016", "Album", "/the1975.png"),
+      ],
+      singles: [
+        release("About You", "2022", "Single", "/the1975.png"),
+        release("Somebody Else", "2016", "Single", "/the1975.png"),
+      ],
+    },
+    bio: "The 1975 are an English band known for alternative rock, synth-pop, and indie pop music.",
+  },
+
+  "ne-yo": {
+    slug: "ne-yo",
+    name: "Ne-Yo",
+    image: "/neyo.png",
+    accent: "#756052",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("So Sick", "—", "3:27", "/neyo.png"),
+      song("Because of You", "—", "4:26", "/neyo.png"),
+      song("Miss Independent", "—", "3:52", "/neyo.png"),
+    ],
+    discography: {
+      albums: [
+        release("In My Own Words", "2006", "Album", "/neyo.png"),
+        release("Because of You", "2007", "Album", "/neyo.png"),
+      ],
+      singles: [
+        release("So Sick", "2006", "Single", "/neyo.png"),
+        release("Miss Independent", "2008", "Single", "/neyo.png"),
+      ],
+    },
+    bio: "Ne-Yo is an American singer, songwriter, and producer known for his smooth R&B vocals.",
+  },
+
+  adele: {
+    slug: "adele",
+    name: "Adele",
+    image: "/adele.png",
+    accent: "#75645b",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Someone Like You", "—", "4:45", "/adele.png"),
+      song("Rolling in the Deep", "—", "3:48", "/adele.png"),
+      song("Easy On Me", "—", "3:44", "/adele.png"),
+    ],
+    discography: {
+      albums: [
+        release("21", "2011", "Album", "/adele.png"),
+        release("30", "2021", "Album", "/adele.png"),
+      ],
+      singles: [
+        release("Rolling in the Deep", "2010", "Single", "/adele.png"),
+        release("Easy On Me", "2021", "Single", "/adele.png"),
+      ],
+    },
+    bio: "Adele is an English singer-songwriter known for her powerful vocals and emotional pop ballads.",
+  },
+
+  "ed-sheeran": {
+    slug: "ed-sheeran",
+    name: "Ed Sheeran",
+    image: "/edsheeran.png",
+    accent: "#8a624f",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Shape of You", "—", "3:53", "/edsheeran.png"),
+      song("Perfect", "—", "4:23", "/edsheeran.png"),
+      song("Thinking Out Loud", "—", "4:41", "/edsheeran.png"),
+    ],
+    discography: {
+      albums: [
+        release("÷ (Divide)", "2017", "Album", "/edsheeran.png"),
+        release("=", "2021", "Album", "/edsheeran.png"),
+      ],
+      singles: [
+        release("Shape of You", "2017", "Single", "/edsheeran.png"),
+        release("Perfect", "2017", "Single", "/edsheeran.png"),
+      ],
+    },
+    bio: "Ed Sheeran is an English singer-songwriter known for acoustic pop, heartfelt lyrics, and melodic storytelling.",
+  },
 };
 
 const spotifyProfile = ({
@@ -885,6 +1091,208 @@ Object.assign(
       release("JUMP", "2025", "Single", "https://i.scdn.co/image/ab67616d0000b2736224d1236b0e0a0e1586efbb"),
     ],
     bio: "BLACKPINK are a global girl group whose new DEADLINE era highlights each member's individuality alongside the group's unmistakable chemistry.",
+  }),
+);
+
+// JUSTIN BIEBER
+Object.assign(
+  artistProfiles["justin-bieber"],
+  spotifyProfile({
+    image: "/justin.png",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Sorry", "—", "3:20", "/justin.png"),
+      song("Love Yourself", "—", "3:53", "/justin.png"),
+      song("What Do You Mean?", "—", "3:26", "/justin.png"),
+    ],
+    albums: [
+      release("Purpose", "2015", "Album", "/justin.png"),
+      release("Justice", "2021", "Album", "/justin.png"),
+    ],
+    singles: [
+      release("Peaches", "2021", "Single", "/justin.png"),
+      release("Holy", "2020", "Single", "/justin.png"),
+    ],
+    bio: "Justin Bieber is a Canadian singer known for his pop and R&B music. He became famous at a young age and is known for songs such as Baby, Sorry, Love Yourself, and Peaches.",
+  }),
+);
+
+// HEV ABI
+Object.assign(
+  artistProfiles["hev-abi"],
+  spotifyProfile({
+    image: "/hevabi.png",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("PWEDE BANG?", "—", "—", "/hevabi.png"),
+      song("Walang Alam", "—", "—", "/hevabi.png"),
+      song("Alam Mo Ba Girl", "—", "—", "/hevabi.png"),
+    ],
+    albums: [],
+    singles: [
+      release("PWEDE BANG?", "2024", "Single", "/hevabi.png"),
+      release("Alam Mo Ba Girl", "2024", "Single", "/hevabi.png"),
+    ],
+    bio: "Hev Abi is a Filipino rapper known for his catchy hip-hop sound, relatable lyrics, and contributions to the modern Filipino rap scene.",
+  }),
+);
+
+// FLOW G
+Object.assign(
+  artistProfiles["flow-g"],
+  spotifyProfile({
+    image: "/flowg.png",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("RAPSTAR", "—", "—", "/flowg.png"),
+      song("Araw-Araw Love", "—", "—", "/flowg.png"),
+      song("Praning", "—", "—", "/flowg.png"),
+    ],
+    albums: [],
+    singles: [
+      release("RAPSTAR", "2022", "Single", "/flowg.png"),
+      release("Araw-Araw Love", "2023", "Single", "/flowg.png"),
+    ],
+    bio: "Flow G is a Filipino rapper and songwriter known for his fast-paced rap delivery, catchy songs, and contributions to Filipino hip-hop.",
+  }),
+);
+
+// SKUSTA CLEE
+Object.assign(
+  artistProfiles["skusta-clee"],
+  spotifyProfile({
+    image: "/skusta.png",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Zebbiana", "—", "—", "/skusta.png"),
+      song("Dance With You", "—", "—", "/skusta.png"),
+      song("Sa Susunod Na Lang", "—", "—", "/skusta.png"),
+    ],
+    albums: [],
+    singles: [
+      release("Zebbiana", "2018", "Single", "/skusta.png"),
+      release("Dance With You", "2020", "Single", "/skusta.png"),
+    ],
+    bio: "Skusta Clee is a Filipino rapper, singer, and songwriter known for his melodic rap style and popular songs in the Filipino hip-hop scene.",
+  }),
+);
+
+// AKON
+Object.assign(
+  artistProfiles.akon,
+  spotifyProfile({
+    image: "/akon.png",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Smack That", "—", "3:32", "/akon.png"),
+      song("Lonely", "—", "3:55", "/akon.png"),
+      song("Right Now (Na Na Na)", "—", "4:01", "/akon.png"),
+    ],
+    albums: [
+      release("Konvicted", "2006", "Album", "/akon.png"),
+      release("Freedom", "2008", "Album", "/akon.png"),
+    ],
+    singles: [
+      release("Smack That", "2006", "Single", "/akon.png"),
+      release("Right Now (Na Na Na)", "2008", "Single", "/akon.png"),
+    ],
+    bio: "Akon is a Senegalese-American singer, songwriter, and record producer known for blending R&B, hip-hop, and pop music. His popular songs include Smack That, Lonely, and Right Now.",
+  }),
+);
+
+// THE 1975
+Object.assign(
+  artistProfiles["the-1975"],
+  spotifyProfile({
+    image: "/the1975.png",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("About You", "—", "5:26", "/the1975.png"),
+      song("Somebody Else", "—", "5:47", "/the1975.png"),
+      song("Robbers", "—", "4:14", "/the1975.png"),
+    ],
+    albums: [
+      release("The 1975", "2013", "Album", "/the1975.png"),
+      release("I Like It When You Sleep, for You Are So Beautiful yet So Unaware of It", "2016", "Album", "/the1975.png"),
+      release("Being Funny in a Foreign Language", "2022", "Album", "/the1975.png"),
+    ],
+    singles: [
+      release("Somebody Else", "2016", "Single", "/the1975.png"),
+      release("About You", "2022", "Single", "/the1975.png"),
+    ],
+    bio: "The 1975 is an English pop rock band known for combining alternative rock, indie pop, and electronic sounds. They are popular for songs such as Somebody Else, Robbers, and About You.",
+  }),
+);
+
+// NE-YO
+Object.assign(
+  artistProfiles["ne-yo"],
+  spotifyProfile({
+    image: "/neyo.png",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("So Sick", "—", "3:27", "/neyo.png"),
+      song("Miss Independent", "—", "3:52", "/neyo.png"),
+      song("Because of You", "—", "4:26", "/neyo.png"),
+    ],
+    albums: [
+      release("In My Own Words", "2006", "Album", "/neyo.png"),
+      release("Year of the Gentleman", "2008", "Album", "/neyo.png"),
+      release("R.E.D.", "2012", "Album", "/neyo.png"),
+    ],
+    singles: [
+      release("So Sick", "2006", "Single", "/neyo.png"),
+      release("Miss Independent", "2008", "Single", "/neyo.png"),
+    ],
+    bio: "Ne-Yo is an American singer, songwriter, and record producer known for his smooth R&B vocals and songwriting. His popular songs include So Sick, Miss Independent, and Because of You.",
+  }),
+);
+
+// ADELE
+Object.assign(
+  artistProfiles.adele,
+  spotifyProfile({
+    image: "/adele.png",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Someone Like You", "—", "4:45", "/adele.png"),
+      song("Rolling in the Deep", "—", "3:48", "/adele.png"),
+      song("Easy On Me", "—", "3:44", "/adele.png"),
+    ],
+    albums: [
+      release("21", "2011", "Album", "/adele.png"),
+      release("25", "2015", "Album", "/adele.png"),
+      release("30", "2021", "Album", "/adele.png"),
+    ],
+    singles: [
+      release("Hello", "2015", "Single", "/adele.png"),
+      release("Easy On Me", "2021", "Single", "/adele.png"),
+    ],
+    bio: "Adele is an English singer and songwriter known for her powerful voice and emotional ballads. Her popular songs include Someone Like You, Rolling in the Deep, Hello, and Easy On Me.",
+  }),
+);
+
+// ED SHEERAN
+Object.assign(
+  artistProfiles["ed-sheeran"],
+  spotifyProfile({
+    image: "/edsheeran.png",
+    monthlyListeners: "—",
+    popularSongs: [
+      song("Shape of You", "—", "3:53", "/edsheeran.png"),
+      song("Perfect", "—", "4:23", "/edsheeran.png"),
+      song("Thinking Out Loud", "—", "4:41", "/edsheeran.png"),
+    ],
+    albums: [
+      release("÷ (Divide)", "2017", "Album", "/edsheeran.png"),
+      release("=", "2021", "Album", "/edsheeran.png"),
+      release("x (Multiply)", "2014", "Album", "/edsheeran.png"),
+    ],
+    singles: [
+      release("Shape of You", "2017", "Single", "/edsheeran.png"),
+      release("Perfect", "2017", "Single", "/edsheeran.png"),
+    ],
+    bio: "Ed Sheeran is an English singer and songwriter known for his acoustic pop music, heartfelt lyrics, and songwriting. His popular songs include Shape of You, Perfect, and Thinking Out Loud.",
   }),
 );
   
