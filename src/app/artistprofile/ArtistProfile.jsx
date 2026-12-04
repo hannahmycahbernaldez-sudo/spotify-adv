@@ -20,7 +20,7 @@ export default function ArtistProfile({ artist }) {
         </div>
 
         <main className={styles.main}>
-          <Link href="/" className={styles.backLink}>
+          <Link href="/home" className={styles.backLink}>
             ← Back to home
           </Link>
 

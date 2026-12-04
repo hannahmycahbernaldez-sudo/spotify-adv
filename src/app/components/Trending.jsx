@@ -46,7 +46,7 @@ export default function Trending({ showAll = false }) {
         ) : (
           <button
             type="button"
-            onClick={() => router.push("/trending")}
+            onClick={() => router.push("/login")}
             className="shrink-0 text-sm font-bold text-gray-400 hover:text-white"
           >
             Show all
