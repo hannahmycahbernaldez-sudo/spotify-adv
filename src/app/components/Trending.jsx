@@ -89,13 +89,19 @@ export default function Trending({ showAll = false }) {
               </div>
 
               <p className="truncate font-bold">{song.title}</p>
-              <Link
-                href={artistHref}
-                onClick={(event) => event.stopPropagation()}
-                className="mt-1 block truncate text-sm text-gray-400 hover:text-white hover:underline"
-              >
-                {artist.name}
-              </Link>
+              <button
+            type="button"
+            onClick={(event) => {
+              event.stopPropagation();
+
+              if (!requireLogin(router)) return;
+
+              router.push(artistHref);
+            }}
+            className="mt-1 block w-full truncate text-left text-sm text-gray-400 hover:text-white hover:underline"
+          >
+            {artist.name}
+          </button>
             </article>
           );
         })}

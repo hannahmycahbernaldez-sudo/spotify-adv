@@ -547,7 +547,7 @@ export const artistProfiles = {
     name: "Justin Bieber",
     image: "/justin.png",
     accent: "#8b765e",
-    monthlyListeners: "—",
+    monthlyListeners: "123,321,456",
     popularSongs: [
       song("Baby", "—", "3:34", "/justin.png"),
       song("Sorry", "—", "3:20", "/justin.png"),
@@ -571,7 +571,7 @@ export const artistProfiles = {
     name: "Hev Abi",
     image: "/hevabi.png",
     accent: "#6d6258",
-    monthlyListeners: "—",
+    monthlyListeners: "200,100",
     popularSongs: [
       song("WELCOME2DTQ", "—", "—", "/hevabi.png"),
       song("ALAMAT", "—", "—", "/hevabi.png"),
@@ -592,7 +592,7 @@ export const artistProfiles = {
     name: "Flow G",
     image: "/flowg.png",
     accent: "#6c625b",
-    monthlyListeners: "—",
+    monthlyListeners: "10,500,100",
     popularSongs: [
       song("Rapstar", "—", "—", "/flowg.png"),
       song("Araw-Araw Love", "—", "—", "/flowg.png"),
@@ -613,7 +613,7 @@ export const artistProfiles = {
     name: "Skusta Clee",
     image: "/skusta.png",
     accent: "#655b56",
-    monthlyListeners: "—",
+    monthlyListeners: "9,800,200",
     popularSongs: [
       song("Dance with You", "—", "—", "/skusta.png"),
       song("Zebbiana", "—", "—", "/skusta.png"),
@@ -634,7 +634,7 @@ export const artistProfiles = {
     name: "Akon",
     image: "/akon.png",
     accent: "#76624f",
-    monthlyListeners: "—",
+    monthlyListeners: "11,500,000",
     popularSongs: [
       song("Lonely", "—", "3:55", "/akon.png"),
       song("Smack That", "—", "3:32", "/akon.png"),
@@ -658,7 +658,7 @@ export const artistProfiles = {
     name: "The 1975",
     image: "/the1975.png",
     accent: "#6c6872",
-    monthlyListeners: "—",
+    monthlyListeners: "3,200,000",
     popularSongs: [
       song("About You", "—", "5:26", "/the1975.png"),
       song("Somebody Else", "—", "5:47", "/the1975.png"),
@@ -682,7 +682,7 @@ export const artistProfiles = {
     name: "Ne-Yo",
     image: "/neyo.png",
     accent: "#756052",
-    monthlyListeners: "—",
+    monthlyListeners: "11,201,000",
     popularSongs: [
       song("So Sick", "—", "3:27", "/neyo.png"),
       song("Because of You", "—", "4:26", "/neyo.png"),
@@ -706,7 +706,7 @@ export const artistProfiles = {
     name: "Adele",
     image: "/adele.png",
     accent: "#75645b",
-    monthlyListeners: "—",
+    monthlyListeners: "5,200,080",
     popularSongs: [
       song("Someone Like You", "—", "4:45", "/adele.png"),
       song("Rolling in the Deep", "—", "3:48", "/adele.png"),
@@ -730,7 +730,7 @@ export const artistProfiles = {
     name: "Ed Sheeran",
     image: "/edsheeran.png",
     accent: "#8a624f",
-    monthlyListeners: "—",
+    monthlyListeners: "20,123,000",
     popularSongs: [
       song("Shape of You", "—", "3:53", "/edsheeran.png"),
       song("Perfect", "—", "4:23", "/edsheeran.png"),
@@ -1099,7 +1099,7 @@ Object.assign(
   artistProfiles["justin-bieber"],
   spotifyProfile({
     image: "/justin.png",
-    monthlyListeners: "—",
+    monthlyListeners: "15,000,000",
     popularSongs: [
       song("Sorry", "—", "3:20", "/justin.png"),
       song("Love Yourself", "—", "3:53", "/justin.png"),
@@ -1122,7 +1122,7 @@ Object.assign(
   artistProfiles["hev-abi"],
   spotifyProfile({
     image: "/hevabi.png",
-    monthlyListeners: "—",
+    monthlyListeners: "1,234,567",
     popularSongs: [
       song("PWEDE BANG?", "—", "—", "/hevabi.png"),
       song("Walang Alam", "—", "—", "/hevabi.png"),
@@ -1142,7 +1142,7 @@ Object.assign(
   artistProfiles["flow-g"],
   spotifyProfile({
     image: "/flowg.png",
-    monthlyListeners: "—",
+    monthlyListeners: "10,500,100",
     popularSongs: [
       song("RAPSTAR", "—", "—", "/flowg.png"),
       song("Araw-Araw Love", "—", "—", "/flowg.png"),
@@ -1162,7 +1162,7 @@ Object.assign(
   artistProfiles["skusta-clee"],
   spotifyProfile({
     image: "/skusta.png",
-    monthlyListeners: "—",
+    monthlyListeners: "9,800,200",
     popularSongs: [
       song("Zebbiana", "—", "—", "/skusta.png"),
       song("Dance With You", "—", "—", "/skusta.png"),
@@ -1182,7 +1182,7 @@ Object.assign(
   artistProfiles.akon,
   spotifyProfile({
     image: "/akon.png",
-    monthlyListeners: "—",
+    monthlyListeners: "11,500,000",
     popularSongs: [
       song("Smack That", "—", "3:32", "/akon.png"),
       song("Lonely", "—", "3:55", "/akon.png"),
@@ -1205,7 +1205,7 @@ Object.assign(
   artistProfiles["the-1975"],
   spotifyProfile({
     image: "/the1975.png",
-    monthlyListeners: "—",
+    monthlyListeners: "3,200,000",
     popularSongs: [
       song("About You", "—", "5:26", "/the1975.png"),
       song("Somebody Else", "—", "5:47", "/the1975.png"),
@@ -1229,7 +1229,7 @@ Object.assign(
   artistProfiles["ne-yo"],
   spotifyProfile({
     image: "/neyo.png",
-    monthlyListeners: "—",
+    monthlyListeners: "11,201,000",
     popularSongs: [
       song("So Sick", "—", "3:27", "/neyo.png"),
       song("Miss Independent", "—", "3:52", "/neyo.png"),
@@ -1253,7 +1253,7 @@ Object.assign(
   artistProfiles.adele,
   spotifyProfile({
     image: "/adele.png",
-    monthlyListeners: "—",
+    monthlyListeners: "15,000,000",
     popularSongs: [
       song("Someone Like You", "—", "4:45", "/adele.png"),
       song("Rolling in the Deep", "—", "3:48", "/adele.png"),
@@ -1277,7 +1277,7 @@ Object.assign(
   artistProfiles["ed-sheeran"],
   spotifyProfile({
     image: "/edsheeran.png",
-    monthlyListeners: "—",
+    monthlyListeners: "10,500,100",
     popularSongs: [
       song("Shape of You", "—", "3:53", "/edsheeran.png"),
       song("Perfect", "—", "4:23", "/edsheeran.png"),

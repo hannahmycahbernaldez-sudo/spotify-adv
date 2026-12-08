@@ -87,7 +87,14 @@ export default function ProfileMenu() {
     <div ref={menuRef} className="relative z-30 shrink-0">
       <button
         type="button"
-        onClick={() => setOpen((isOpen) => !isOpen)}
+          onClick={() => {
+          if (!profile.loggedIn) {
+            router.push("/login");
+            return;
+          }
+
+          setOpen((isOpen) => !isOpen);
+        }}
         className="flex items-center gap-2 rounded-full bg-[#242424] p-1 pr-3 text-white transition hover:bg-[#333333] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
         aria-label="Open profile menu"
         aria-expanded={open}
