@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -13,10 +14,10 @@ export default function HomeContent() {
   return (
     <div className="min-h-screen bg-black text-white">
       {/* Top Section */}
-      <div className="relative mb-8 flex flex-wrap items-center justify-between gap-4">
+      <div className="mb-8 flex w-full min-w-0 items-center gap-4">
 
         {/* Left Side: Spotify Logo and All Button */}
-        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-3">
+        <div className="flex shrink-0 items-center gap-3">
 
           {/* Spotify Logo */}
           <Link href="/home" aria-label="Spotify Home">
@@ -32,7 +33,7 @@ export default function HomeContent() {
             <button
               key={category}
               type="button"
-              className={`rounded-full px-4 py-2 text-sm font-semibold transition ${
+              className={`shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition ${
                 index === 0
                   ? "bg-white text-black"
                   : "bg-[#242424] text-white hover:bg-[#333333]"
@@ -43,53 +44,53 @@ export default function HomeContent() {
           ))}
         </div>
 
-        {/* Center: Home Navigation and Search Bar */}
-        <div className="absolute left-1/2 top-0 flex -translate-x-1/2 items-center gap-3">
+        {/* Home Navigation */}
+        <Link
+          href="/home"
+          aria-label="Home"
+          className="flex h-13 w-13 shrink-0 items-center justify-center rounded-full bg-[#242424] transition hover:bg-[#333333]"
+        >
+          <Home className="h-5 w-5 text-white" />
+        </Link>
 
-          {/* Home Navigation */}
-          <Link
-            href="/home"
-            aria-label="Home"
-            className="flex h-13 w-13 shrink-0 items-center justify-center rounded-full bg-[#242424] transition hover:bg-[#333333]"
-          >
-            <Home className="h-5 w-5 text-white" />
-          </Link>
+        {/* Search Bar */}
+        <div className="flex h-13 min-w-0 flex-1 items-center rounded-full bg-[#1f1f1f] px-4 transition hover:bg-[#2a2a2a] focus-within:outline focus-within:outline-2 focus-within:outline-white">
+          <Search
+            aria-hidden="true"
+            className="mr-3 h-5 w-5 shrink-0 text-gray-400"
+          />
 
-          {/* Search Bar */}
-          <div className="flex h-13 w-125 max-w-[75vw] items-center rounded-full bg-[#1f1f1f] px-4 transition hover:bg-[#2a2a2a] focus-within:ring-2 focus-within:ring-white">
-            <Search
-              aria-hidden="true"
-              className="mr-3 h-5 w-5 shrink-0 text-gray-400"
-            />
-
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="Which artist are you looking for?"
-              aria-label="Search artists"
-              className="min-w-0 w-full bg-transparent text-white outline-none placeholder:text-gray-300"
-            />
-          </div>
+          <input
+            type="text"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="Which artist are you looking for?"
+            aria-label="Search artists"
+            className="min-w-0 w-full bg-transparent text-white outline-none placeholder:text-gray-300"
+          />
         </div>
 
-        {/* Right Side: Explore Premium, Install App, Profile Menu */}
-        <div className="flex flex-wrap items-center gap-3">
+        {/* Right Side: Premium, Install App, Profile */}
+        <div className="flex shrink-0 items-center gap-3">
+
+          {/* Explore Premium */}
           <Link
             href="/premium"
-            className="rounded-full bg-white px-5 py-2 text-sm font-bold text-black transition hover:scale-105"
+            className="shrink-0 whitespace-nowrap rounded-full bg-white px-5 py-2 text-sm font-bold text-black transition hover:scale-105"
           >
             Explore Premium
           </Link>
 
+          {/* Install App */}
           <button
             type="button"
-            className="flex items-center gap-2 hover:text-white"
+            className="flex shrink-0 items-center gap-2 whitespace-nowrap text-gray-400 transition hover:text-gray-200"
           >
-            <Download aria-hidden="true" className="h-4 w-4" />
+            <Download aria-hidden="true" className="h-4 w-4 shrink-0" />
             Install App
           </button>
 
+          {/* Profile Menu */}
           <ProfileMenu />
         </div>
       </div>
