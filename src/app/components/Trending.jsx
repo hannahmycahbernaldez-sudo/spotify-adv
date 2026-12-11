@@ -29,12 +29,21 @@ function PauseIcon() {
   );
 }
 
-export default function Trending({ showAll = false, inlineExpand = false }) {
+export default function Trending({ inlineExpand = false }) {
   const router = useRouter();
   const { currentSong, isPlaying, toggleSong } = useHomePlayer();
-  const [isExpanded, setIsExpanded] = useState(showAll);
-  const displayAllSongs = showAll || isExpanded;
+  const [isExpanded, setIsExpanded] = useState(false);
+  const displayAllSongs = isExpanded;
   const songsToShow = displayAllSongs ? trendingSongs : trendingSongs.slice(0, 6);
+
+  function handleShowAll() {
+    if (!isLoggedIn()) {
+      router.push("/login");
+      return;
+    }
+
+    setIsExpanded(true);
+  }
 
   return (
     <section className="text-white">
@@ -43,14 +52,7 @@ export default function Trending({ showAll = false, inlineExpand = false }) {
           {displayAllSongs ? "All trending songs" : "Trending songs"}
         </h1>
 
-        {showAll ? (
-          <Link
-            href="/"
-            className="shrink-0 text-sm font-bold text-gray-400 hover:text-white"
-          >
-            Back to home
-          </Link>
-        ) : inlineExpand ? (
+        {inlineExpand || displayAllSongs ? (
           <button
             type="button"
             onClick={() => setIsExpanded((expanded) => !expanded)}
@@ -61,7 +63,7 @@ export default function Trending({ showAll = false, inlineExpand = false }) {
         ) : (
           <button
             type="button"
-            onClick={() => router.push("/trending")}
+            onClick={handleShowAll}
             className="shrink-0 text-sm font-bold text-gray-400 hover:text-white"
           >
             Show all

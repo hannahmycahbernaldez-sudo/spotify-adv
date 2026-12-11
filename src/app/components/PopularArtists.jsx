@@ -2,10 +2,15 @@
 
 import { useRouter } from "next/navigation";
 import { allArtists } from "../artistprofile/artistData";
+import { isLoggedIn } from "../utils/auth";
 import ArtistGrid from "./ArtistGrid";
 
 export default function PopularArtists() {
   const router = useRouter();
+
+  function handleShowAll() {
+    router.push(isLoggedIn() ? "/artists" : "/login");
+  }
 
   return (
     <section className="mt-16 text-white">
@@ -14,7 +19,7 @@ export default function PopularArtists() {
 
         <button
           type="button"
-          onClick={() => router.push("/artists")}
+          onClick={handleShowAll}
           className="shrink-0 text-sm font-bold text-gray-400 hover:text-white"
         >
           Show all
