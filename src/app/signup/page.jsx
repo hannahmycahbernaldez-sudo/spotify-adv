@@ -13,6 +13,7 @@ export default function Signup() {
   const router = useRouter();
   const [displayName, setDisplayName] = useState("");
   const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [error, setError] = useState("");
 
   const handleSubmit = (event) => {
@@ -25,6 +26,11 @@ export default function Signup() {
 
     if (!emailPattern.test(email.trim())) {
       setError("Enter a valid email.");
+      return;
+    }
+
+    if (password.length < 6) {
+      setError("Your password must be at least 6 characters.");
       return;
     }
 
@@ -67,6 +73,7 @@ export default function Signup() {
               setError("");
             }}
             autoComplete="name"
+            required
             className="mb-5 w-full rounded-md border border-gray-500 bg-transparent px-3 py-3 outline-none transition focus:border-white focus:ring-2 focus:ring-white"
           />
 
@@ -83,6 +90,25 @@ export default function Signup() {
               setError("");
             }}
             autoComplete="email"
+            required
+            aria-invalid={Boolean(error)}
+            className="mb-2 w-full rounded-md border border-gray-500 bg-transparent px-3 py-3 outline-none transition focus:border-white focus:ring-2 focus:ring-white"
+          />
+
+          <label htmlFor="signup-password" className="mb-2 block text-sm font-bold">
+            Password
+          </label>
+          <input
+            id="signup-password"
+            name="password"
+            type="password"
+            value={password}
+            onChange={(event) => {
+              setPassword(event.target.value);
+              setError("");
+            }}
+            autoComplete="new-password"
+            minLength={6}
             required
             aria-invalid={Boolean(error)}
             className="mb-2 w-full rounded-md border border-gray-500 bg-transparent px-3 py-3 outline-none transition focus:border-white focus:ring-2 focus:ring-white"
