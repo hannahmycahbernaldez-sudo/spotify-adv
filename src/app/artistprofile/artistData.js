@@ -13,6 +13,7 @@ const release = (title, year, type, image) => ({
 });
 
 export const artistProfiles = {
+  // THE RIDLEYS
   "the-ridleys": {
     slug: "the-ridleys",
     name: "The Ridleys",
@@ -36,6 +37,7 @@ export const artistProfiles = {
     },
     bio: "The Ridleys bring warm harmonies, intimate songwriting, and a bright indie-pop sound to every story they tell.",
   },
+  // ARTHUR NERY
   "arthur-nery": {
     slug: "arthur-nery",
     name: "Arthur Nery",
@@ -59,6 +61,7 @@ export const artistProfiles = {
     },
     bio: "Arthur Nery is a Filipino singer-songwriter known for expressive vocals and soulful pop songs about love and longing.",
   },
+  // TAYLOR SWIFT
   "taylor-swift": {
     slug: "taylor-swift",
     name: "Taylor Swift",
@@ -82,6 +85,7 @@ export const artistProfiles = {
     },
     bio: "Taylor Swift is a singer-songwriter whose vivid storytelling travels across country, pop, folk, and alternative sounds.",
   },
+  // ARIANA GRANDE
   "ariana-grande": {
     slug: "ariana-grande",
     name: "Ariana Grande",
@@ -105,6 +109,7 @@ export const artistProfiles = {
     },
     bio: "Ariana Grande is a multi-platinum vocalist celebrated for her agile range, polished pop writing, and unmistakable tone.",
   },
+  // SHEAN
   shean: {
     slug: "shean",
     name: "SHEAN",
@@ -128,6 +133,7 @@ export const artistProfiles = {
     },
     bio: "SHEAN pairs reflective Filipino songwriting with atmospheric pop arrangements and a voice that keeps every lyric close.",
   },
+  // JIN DC
   "jin-dc": {
     slug: "jin-dc",
     name: "Jin DC",
@@ -151,6 +157,7 @@ export const artistProfiles = {
     },
     bio: "Jin DC creates gentle, guitar-led pop with honest melodies about finding your way back to the people you love.",
   },
+  // OLIVIA RODRIGO
   "olivia-rodrigo": {
     slug: "olivia-rodrigo",
     name: "Olivia Rodrigo",
@@ -174,6 +181,7 @@ export const artistProfiles = {
     },
     bio: "Olivia Rodrigo turns sharp teenage feeling into cathartic pop-rock, pairing confessional lyrics with huge, memorable hooks.",
   },
+  // ASHE
   ashe: {
     slug: "ashe",
     name: "Ashe",
@@ -197,6 +205,7 @@ export const artistProfiles = {
     },
     bio: "Ashe writes cinematic pop songs with a sharp sense of humor, a vulnerable perspective, and a voice built for singalongs.",
   },
+  // GEHLEE
   gehlee: {
     slug: "gehlee",
     name: "GEHLEE",
@@ -220,6 +229,7 @@ export const artistProfiles = {
     },
     bio: "GEHLEE brings a bright, modern pop sound to songs about connection, confidence, and the rush of discovering your voice.",
   },
+  // FITTERKARMA
   fitterkarma: {
     slug: "fitterkarma",
     name: "fitterkarma",
@@ -243,6 +253,7 @@ export const artistProfiles = {
     },
     bio: "fitterkarma makes intimate alternative pop where hazy production and emotionally direct writing meet in the middle.",
   },
+  // CUP OF JOE
   "cup-of-joe": {
     slug: "cup-of-joe",
     name: "Cup of Joe",
@@ -266,6 +277,7 @@ export const artistProfiles = {
     },
     bio: "Cup of Joe blend Filipino pop, rock, and nostalgic storytelling into songs that feel both familiar and completely their own.",
   },
+  // CALEIN
   calein: {
     slug: "calein",
     name: "Calein",
@@ -289,6 +301,7 @@ export const artistProfiles = {
     },
     bio: "Calein crafts soft, wistful pop that lingers on the small details of hope, distance, and new beginnings.",
   },
+  // TJ MONTERDE
   "tj-monterde": {
     slug: "tj-monterde",
     name: "TJ Monterde",
@@ -312,6 +325,7 @@ export const artistProfiles = {
     },
     bio: "TJ Monterde is a Filipino singer-songwriter whose heartfelt ballads celebrate commitment, home, and everyday love.",
   },
+  // JENNIE
   jennie: {
     slug: "jennie",
     name: "JENNIE",
@@ -335,6 +349,7 @@ export const artistProfiles = {
     },
     bio: "JENNIE is a South Korean artist whose solo work moves between sleek pop, rap, and expressive, fashion-forward production.",
   },
+  // BLACKPINK
   blackpink: {
     slug: "blackpink",
     name: "BLACKPINK",
@@ -358,6 +373,7 @@ export const artistProfiles = {
     },
     bio: "BLACKPINK combine bold pop production, hip-hop energy, and four distinct voices into a globally recognized sound.",
   },
+  // NIKI
   niki: {
     slug: "niki",
     name: "NIKI",
@@ -381,6 +397,7 @@ export const artistProfiles = {
     },
     bio: "NIKI writes deeply personal pop and R&B, balancing conversational lyrics with elegant melodies and a warm, understated delivery.",
   },
+  // BRUNO MARS
   "bruno-mars": {
     slug: "bruno-mars",
     name: "Bruno Mars",
@@ -404,6 +421,7 @@ export const artistProfiles = {
     },
     bio: "Bruno Mars brings classic soul, funk, pop, and showmanship together in songs made for dancing and singing along.",
   },
+  // ROSÉ
   rose: {
     slug: "rose",
     name: "ROSÉ",
@@ -427,6 +445,7 @@ export const artistProfiles = {
     },
     bio: "ROSÉ pairs a distinctive, emotional voice with luminous pop-rock arrangements and a deeply personal songwriting style.",
   },
+  // BILLIE EILISH
   "billie-eilish": {
     slug: "billie-eilish",
     name: "Billie Eilish",
@@ -450,6 +469,7 @@ export const artistProfiles = {
     },
     bio: "Billie Eilish makes atmospheric pop that turns quiet details, unconventional production, and powerful emotion into an intimate experience.",
   },
+  // SOMBR
   sombr: {
     slug: "sombr",
     name: "sombr",
@@ -473,6 +493,7 @@ export const artistProfiles = {
     },
     bio: "sombr turns bedroom-pop textures and restless young love into concise, atmospheric songs with an immediate pull.",
   },
+  // SZA
   sza: {
     slug: "sza",
     name: "SZA",
@@ -496,6 +517,7 @@ export const artistProfiles = {
     },
     bio: "SZA blends alternative R&B, soul, and hip-hop into candid songs about desire, self-worth, uncertainty, and growth.",
   },
+  // DRAKE
   drake: {
     slug: "drake",
     name: "Drake",
@@ -519,6 +541,7 @@ export const artistProfiles = {
     },
     bio: "Drake moves fluidly between rap, R&B, and melodic pop, building a catalog around sharp observation and memorable hooks.",
   },
+  // SILENT SANCTUARY
   "silent-sanctuary": {
     slug: "silent-sanctuary",
     name: "Silent Sanctuary",
@@ -542,7 +565,8 @@ export const artistProfiles = {
     },
     bio: "Silent Sanctuary are known for emotionally rich Filipino alternative rock, blending strings, poetry, and memorable melodies.",
   },
-    "justin-bieber": {
+  // JUSTIN BIEBER
+  "justin-bieber": {
     slug: "justin-bieber",
     name: "Justin Bieber",
     image: "/justin.png",
@@ -566,6 +590,7 @@ export const artistProfiles = {
     bio: "Justin Bieber is a Canadian singer known for pop and R&B songs such as Baby, Sorry, and Love Yourself.",
   },
 
+  // HEV ABI
   "hev-abi": {
     slug: "hev-abi",
     name: "Hev Abi",
@@ -587,6 +612,7 @@ export const artistProfiles = {
     bio: "Hev Abi is a Filipino rapper known for melodic hip-hop and modern OPM rap.",
   },
 
+  // FLOW G
   "flow-g": {
     slug: "flow-g",
     name: "Flow G",
@@ -608,6 +634,7 @@ export const artistProfiles = {
     bio: "Flow G is a Filipino rapper known for his sharp delivery and catchy hip-hop songs.",
   },
 
+  // SKUSTA CLEE
   "skusta-clee": {
     slug: "skusta-clee",
     name: "Skusta Clee",
@@ -629,6 +656,7 @@ export const artistProfiles = {
     bio: "Skusta Clee is a Filipino rapper and songwriter known for his melodic rap and OPM hip-hop music.",
   },
 
+  // AKON
   akon: {
     slug: "akon",
     name: "Akon",
@@ -653,6 +681,7 @@ export const artistProfiles = {
     bio: "Akon is a Senegalese-American singer, songwriter, and producer known for R&B, hip-hop, and pop music.",
   },
 
+  // THE 1975
   "the-1975": {
     slug: "the-1975",
     name: "The 1975",
@@ -677,6 +706,7 @@ export const artistProfiles = {
     bio: "The 1975 are an English band known for alternative rock, synth-pop, and indie pop music.",
   },
 
+  // NE-YO
   "ne-yo": {
     slug: "ne-yo",
     name: "Ne-Yo",
@@ -701,6 +731,7 @@ export const artistProfiles = {
     bio: "Ne-Yo is an American singer, songwriter, and producer known for his smooth R&B vocals.",
   },
 
+  // ADELE
   adele: {
     slug: "adele",
     name: "Adele",
@@ -725,6 +756,7 @@ export const artistProfiles = {
     bio: "Adele is an English singer-songwriter known for her powerful vocals and emotional pop ballads.",
   },
 
+  // ED SHEERAN
   "ed-sheeran": {
     slug: "ed-sheeran",
     name: "Ed Sheeran",
@@ -768,6 +800,7 @@ const spotifyProfile = ({
   bio,
 });
 
+// THE RIDLEYS
 Object.assign(
   artistProfiles["the-ridleys"],
   spotifyProfile({
@@ -791,6 +824,7 @@ Object.assign(
   }),
 );
 
+// ARTHUR NERY
 Object.assign(
   artistProfiles["arthur-nery"],
   spotifyProfile({
@@ -814,6 +848,7 @@ Object.assign(
   }),
 );
 
+// TAYLOR SWIFT
 Object.assign(
   artistProfiles["taylor-swift"],
   spotifyProfile({
@@ -837,6 +872,7 @@ Object.assign(
   }),
 );
 
+// ARIANA GRANDE
 Object.assign(
   artistProfiles["ariana-grande"],
   spotifyProfile({
@@ -860,6 +896,7 @@ Object.assign(
   }),
 );
 
+// SHEAN
 Object.assign(
   artistProfiles.shean,
   spotifyProfile({
@@ -877,6 +914,7 @@ Object.assign(
   }),
 );
 
+// JIN DC
 Object.assign(
   artistProfiles["jin-dc"],
   spotifyProfile({
@@ -897,6 +935,7 @@ Object.assign(
   }),
 );
 
+// OLIVIA RODRIGO
 Object.assign(
   artistProfiles["olivia-rodrigo"],
   spotifyProfile({
@@ -920,6 +959,7 @@ Object.assign(
   }),
 );
 
+// ASHE
 Object.assign(
   artistProfiles.ashe,
   spotifyProfile({
@@ -943,6 +983,7 @@ Object.assign(
   }),
 );
 
+// FITTERKARMA
 Object.assign(
   artistProfiles.fitterkarma,
   spotifyProfile({
@@ -965,6 +1006,7 @@ Object.assign(
   }),
 );
 
+// CUP OF JOE
 Object.assign(
   artistProfiles["cup-of-joe"],
   spotifyProfile({
@@ -988,6 +1030,7 @@ Object.assign(
   }),
 );
 
+// CALEIN
 Object.assign(
   artistProfiles.calein,
   spotifyProfile({
@@ -1008,6 +1051,7 @@ Object.assign(
   }),
 );
 
+// TJ MONTERDE
 Object.assign(
   artistProfiles["tj-monterde"],
   spotifyProfile({
@@ -1031,6 +1075,7 @@ Object.assign(
   }),
 );
 
+// GEHLEE
 Object.assign(
   artistProfiles.gehlee,
   spotifyProfile({
@@ -1048,6 +1093,7 @@ Object.assign(
   }),
 );
 
+// JENNIE
 Object.assign(
   artistProfiles.jennie,
   spotifyProfile({
@@ -1071,6 +1117,7 @@ Object.assign(
   }),
 );
 
+// BLACKPINK
 Object.assign(
   artistProfiles.blackpink,
   spotifyProfile({
