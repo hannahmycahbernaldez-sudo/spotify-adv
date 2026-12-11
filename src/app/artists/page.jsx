@@ -7,6 +7,7 @@ import ArtistGrid from "../components/ArtistGrid";
 import Navbar from "../components/Navbar";
 import Sidebar from "../components/Sidebar";
 import { allArtists } from "../artistprofile/artistData";
+import { isLoggedIn } from "../utils/auth";
 
 export default function ArtistsPage() {
   return (
@@ -43,18 +44,18 @@ function ArtistsDirectory() {
         <main className="min-w-0 flex-1 overflow-auto rounded-lg bg-[#121212] p-6 text-white">
           <button
             type="button"
-            onClick={() => router.push("/")}
-            className="text-sm font-bold text-gray-400 hover:text-white"
+            onClick={() => router.push(isLoggedIn() ? "/home" : "/")}
+            className="text-sm font-medium text-gray-300 hover:text-white"
           >
             ← Back to home
           </button>
 
           <div className="mb-8 mt-6">
-            <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#1ed760]">
+            <p className="mb-2 text-sm font-semibold uppercase tracking-widest text-[#1ed760]">
               Artist directory
             </p>
 
-            <h1 className="text-4xl font-extrabold">
+            <h1 className="text-4xl font-semibold leading-tight">
               All artists
             </h1>
 

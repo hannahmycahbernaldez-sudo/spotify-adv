@@ -102,11 +102,11 @@ export default function ProfileMenu() {
         aria-expanded={open}
         aria-haspopup="menu"
       >
-        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-linear-to-br from-green-400 to-green-700 text-sm font-extrabold text-black">
+        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#1ed760] text-sm font-semibold text-black">
           {initials}
         </span>
 
-        <span className="min-w-0 truncate whitespace-nowrap text-sm font-bold">
+        <span className="min-w-0 truncate whitespace-nowrap text-sm font-semibold">
           {profile.displayName}
         </span>
 
@@ -125,12 +125,12 @@ export default function ProfileMenu() {
           aria-label="Profile menu"
         >
           <div className="flex items-center gap-3 px-2 py-2">
-            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-linear-to-br from-green-400 to-green-700 font-extrabold text-black">
+            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[#1ed760] font-semibold text-black">
               {initials}
             </span>
 
             <div className="min-w-0">
-              <p className="truncate font-bold">{profile.displayName}</p>
+              <p className="truncate font-semibold">{profile.displayName}</p>
               <p className="truncate text-xs text-gray-400">
                 {profile.email || providerLabel}
               </p>

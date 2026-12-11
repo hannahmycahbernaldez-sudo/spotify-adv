@@ -164,7 +164,7 @@ export default function MusicSearch() {
                     className={`h-10 w-10 shrink-0 object-cover ${result.type === "artist" ? "rounded-full" : "rounded-md"}`}
                   />
                   <span className="min-w-0">
-                    <span className="flex items-center gap-2 truncate text-sm font-bold text-white">
+                    <span className="flex items-center gap-2 truncate text-sm font-semibold text-white">
                       {result.type === "artist" ? (
                         <UserRound
                           className="h-4 w-4 shrink-0 text-gray-400"

@@ -48,7 +48,7 @@ export default function Trending({ inlineExpand = false }) {
   return (
     <section className="text-white">
       <div className="mb-5 flex items-center justify-between gap-4">
-        <h1 className="text-2xl font-bold">
+        <h1 className="text-2xl font-semibold tracking-tight">
           {displayAllSongs ? "All trending songs" : "Trending songs"}
         </h1>
 
@@ -56,7 +56,7 @@ export default function Trending({ inlineExpand = false }) {
           <button
             type="button"
             onClick={() => setIsExpanded((expanded) => !expanded)}
-            className="shrink-0 text-sm font-bold text-gray-400 hover:text-white"
+            className="shrink-0 text-sm font-medium text-gray-300 hover:text-white"
           >
             {isExpanded ? "Show less" : "Show all"}
           </button>
@@ -64,7 +64,7 @@ export default function Trending({ inlineExpand = false }) {
           <button
             type="button"
             onClick={handleShowAll}
-            className="shrink-0 text-sm font-bold text-gray-400 hover:text-white"
+            className="shrink-0 text-sm font-medium text-gray-300 hover:text-white"
           >
             Show all
           </button>
@@ -113,7 +113,7 @@ export default function Trending({ inlineExpand = false }) {
                 </button>
               </div>
 
-              <p className="truncate font-bold">{song.title}</p>
+              <p className="truncate font-semibold">{song.title}</p>
               <Link
                 href={artistHref}
                 onClick={(event) => {

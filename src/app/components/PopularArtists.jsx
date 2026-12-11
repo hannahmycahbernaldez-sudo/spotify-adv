@@ -15,12 +15,12 @@ export default function PopularArtists() {
   return (
     <section className="mt-16 text-white">
       <div className="mb-5 flex items-center justify-between gap-4">
-        <h2 className="text-2xl font-bold">Popular artists</h2>
+        <h2 className="text-2xl font-semibold tracking-tight">Popular artists</h2>
 
         <button
           type="button"
           onClick={handleShowAll}
-          className="shrink-0 text-sm font-bold text-gray-400 hover:text-white"
+          className="shrink-0 text-sm font-medium text-gray-300 hover:text-white"
         >
           Show all
         </button>

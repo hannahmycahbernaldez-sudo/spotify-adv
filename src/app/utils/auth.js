@@ -1,10 +1,24 @@
 const SESSION_KEY = "isLoggedIn";
+const PREMIUM_KEY = "isPremiumMember";
 
 export function isLoggedIn() {
   return (
     typeof window !== "undefined" &&
     window.localStorage.getItem(SESSION_KEY) === "true"
   );
+}
+
+export function isPremiumMember() {
+  return (
+    typeof window !== "undefined" &&
+    window.localStorage.getItem(PREMIUM_KEY) === "true"
+  );
+}
+
+export function joinPremium() {
+  if (typeof window === "undefined") return;
+
+  window.localStorage.setItem(PREMIUM_KEY, "true");
 }
 
 export function createSession({ email = "", displayName = "", provider = "email" } = {}) {

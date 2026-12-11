@@ -83,12 +83,18 @@ export default function Login() {
       </Link>
 
       <div className="absolute right-8 top-6">
-        <Image src="/spotify.png" alt="Spotify Logo" width={40} height={40} priority />
+        <Image
+          src="/spotify.png"
+          alt="Spotify Logo"
+          width={40}
+          height={40}
+          priority
+        />
       </div>
 
       <div className="w-full max-w-sm">
-        <h1 className="mb-3 text-center text-4xl font-bold">
-          {step === "email" ? "Welcome back" : "Enter your password"}
+        <h1 className="mb-3 text-center text-3xl font-semibold leading-tight sm:text-4xl">
+          {step === "email" ? "Welcome Back" : "Enter your password"}
         </h1>
 
         {step === "email" ? (
@@ -101,7 +107,7 @@ export default function Login() {
             <button
               type="button"
               onClick={handleBackToEmail}
-              className="ml-4 shrink-0 font-bold text-white hover:underline"
+              className="ml-4 shrink-0 font-semibold text-white hover:underline"
             >
               Change
             </button>
@@ -114,7 +120,7 @@ export default function Login() {
         >
           {step === "email" ? (
             <>
-              <label htmlFor="email" className="mb-2 block text-sm font-bold">
+              <label htmlFor="email" className="mb-2 block text-sm font-semibold">
                 Email
               </label>
               <input
@@ -141,7 +147,10 @@ export default function Login() {
             </>
           ) : (
             <>
-              <label htmlFor="password" className="mb-2 block text-sm font-bold">
+              <label
+                htmlFor="password"
+                className="mb-2 block text-sm font-semibold"
+              >
                 Password
               </label>
               <div className="relative">
@@ -183,7 +192,11 @@ export default function Login() {
           )}
 
           {error && (
-            <p id="login-error" className="mb-4 text-sm text-red-500" role="alert">
+            <p
+              id="login-error"
+              className="mb-4 text-sm text-red-500"
+              role="alert"
+            >
               {error}
             </p>
           )}
@@ -191,7 +204,7 @@ export default function Login() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="w-full rounded-full bg-green-500 py-3 font-bold text-black transition hover:bg-green-400 disabled:cursor-not-allowed disabled:opacity-60"
+            className="w-full rounded-full bg-green-500 py-3 font-semibold text-black transition hover:bg-green-400 disabled:cursor-not-allowed disabled:opacity-60"
           >
             {isSubmitting
               ? "Signing in..."
@@ -204,7 +217,7 @@ export default function Login() {
         {step === "password" && (
           <Link
             href="/forgot-password"
-            className="mt-5 block text-center text-sm font-bold text-white hover:underline"
+            className="mt-5 block text-center text-sm font-semibold text-white hover:underline"
           >
             Forgot your password?
           </Link>
@@ -234,7 +247,9 @@ export default function Login() {
                     height={24}
                     className="absolute left-6 h-6 w-6"
                   />
-                  <span className="font-bold">Continue with {provider.name}</span>
+                  <span className="font-semibold">
+                    Continue with {provider.name}
+                  </span>
                 </button>
               ))}
             </div>
@@ -265,7 +280,10 @@ export default function Login() {
 
         <div className="mt-8 text-center text-gray-400">
           <p>Don&apos;t have an account?</p>
-          <Link href="/signup" className="mt-3 inline-block font-bold text-white hover:underline">
+          <Link
+            href="/signup"
+            className="mt-3 inline-block font-semibold text-white hover:underline"
+          >
             Sign up
           </Link>
         </div>

@@ -7,7 +7,7 @@ export default function Sidebar() {
   return (
     <aside className="hidden h-full w-[315px] shrink-0 flex-col rounded-lg bg-[#121212] p-4 text-white lg:flex">
       <div className="mb-10 flex items-center justify-between">
-        <p className="text-lg font-bold">Your Library</p>
+        <p className="text-lg font-semibold">Your Library</p>
 
         <Link
           href="/login"
@@ -19,19 +19,19 @@ export default function Sidebar() {
       </div>
 
       <div className="mb-6 rounded-lg bg-[#242424] p-5">
-        <p className="mb-2 font-bold">Create your first playlist</p>
+        <p className="mb-2 font-semibold">Create your first playlist</p>
         <p className="mb-4 text-sm">It&apos;s easy, we&apos;ll help you</p>
 
         <Link
           href="/login"
-          className="rounded-full bg-white px-4 py-2 text-sm font-bold text-black hover:scale-105"
+          className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-black hover:scale-105"
         >
           Create playlist
         </Link>
       </div>
 
       <div className="rounded-lg bg-[#242424] p-5">
-        <p className="mb-2 font-bold">
+          <p className="mb-2 font-semibold">
           Let&apos;s find some podcasts to follow
         </p>
         <p className="mb-4 text-sm">
@@ -40,7 +40,7 @@ export default function Sidebar() {
 
         <Link
           href="/login"
-          className="rounded-full bg-white px-4 py-2 text-sm font-bold text-black hover:scale-105"
+          className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-black hover:scale-105"
         >
           Browse podcasts
         </Link>
@@ -56,7 +56,7 @@ export default function Sidebar() {
       </div>
 
       <span
-        className="mt-6 flex w-fit items-center gap-2 rounded-full border border-gray-500 px-4 py-2 text-sm font-bold"
+        className="mt-6 flex w-fit items-center gap-2 rounded-full border border-gray-500 px-4 py-2 text-sm font-semibold"
       >
         <Globe2 aria-hidden="true" className="h-4 w-4" />
         English

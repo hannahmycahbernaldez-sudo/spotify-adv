@@ -1,5 +1,9 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
+import { useEffect, useState } from "react";
+import { isLoggedIn } from "../utils/auth";
 
 const links = [
   { href: "/premium", label: "Premium" },
@@ -8,11 +12,21 @@ const links = [
 ];
 
 export default function PublicNavbar({ activePage }) {
+  const [loggedIn, setLoggedIn] = useState(false);
+
+  useEffect(() => {
+    const timeoutId = window.setTimeout(() => {
+      setLoggedIn(isLoggedIn());
+    }, 0);
+
+    return () => window.clearTimeout(timeoutId);
+  }, []);
+
   return (
     <header className="flex min-h-[56px] items-center justify-between gap-4 bg-black px-5 py-2 text-white max-[700px]:gap-3 max-[700px]:px-4">
       <Link
-        href="/"
-        className="inline-flex min-w-0 shrink-0 items-center gap-2 text-base font-bold text-white no-underline"
+        href={loggedIn ? "/home" : "/"}
+        className="inline-flex min-w-0 shrink-0 items-center gap-2 text-base font-semibold text-white no-underline"
         aria-label="Spotify home"
       >
         <Image
@@ -30,7 +44,7 @@ export default function PublicNavbar({ activePage }) {
           <Link
             href={href}
             key={href}
-            className={`whitespace-nowrap text-sm font-bold no-underline transition-colors hover:text-white max-[700px]:text-xs ${activePage === href ? "text-white" : "text-gray-300"}`}
+            className={`whitespace-nowrap text-sm font-semibold no-underline transition-colors hover:text-white max-[700px]:text-xs ${activePage === href ? "text-white" : "text-gray-300"}`}
             aria-current={activePage === href ? "page" : undefined}
           >
             {label}

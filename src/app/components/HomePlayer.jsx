@@ -137,15 +137,13 @@ export function QuickMix() {
   const { currentSong, isPlaying, playMix, shuffleMix } = useHomePlayer();
 
   return (
-    <section className="relative mb-10 overflow-hidden rounded-2xl bg-gradient-to-br from-[#1ed760] via-[#78e89e] to-[#d8ffe5] p-6 text-black shadow-xl sm:p-8">
-      <div className="absolute -right-16 -top-20 h-56 w-56 rounded-full bg-white/30 blur-2xl" aria-hidden="true" />
-
+    <section className="relative mb-10 overflow-hidden rounded-2xl bg-[#5de394] p-6 text-black shadow-lg sm:p-8">
       <div className="relative z-10 flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <div className="max-w-xl">
-          <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.16em] text-black/65">
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-black/65">
             Quick mix
           </p>
-          <h1 className="text-3xl font-black tracking-tight sm:text-4xl">
+          <h1 className="text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
             Your next favorite song is here.
           </h1>
           <p className="mt-3 max-w-lg text-sm font-medium text-black/70 sm:text-base">
@@ -159,7 +157,7 @@ export function QuickMix() {
             onClick={playMix}
             aria-pressed={isPlaying}
             aria-label={isPlaying ? "Restart mix" : "Play mix"}
-            className="inline-flex items-center gap-2 rounded-full bg-black px-5 py-3 text-sm font-bold text-white transition hover:scale-105 hover:bg-[#242424]"
+            className="inline-flex items-center gap-2 rounded-full bg-black px-5 py-3 text-sm font-semibold text-white transition hover:scale-105 hover:bg-[#242424]"
           >
             <Play className="h-4 w-4 fill-current" aria-hidden="true" />
             {isPlaying ? "Playing mix" : "Play mix"}
@@ -168,7 +166,7 @@ export function QuickMix() {
             type="button"
             onClick={shuffleMix}
             aria-label="Shuffle mix"
-            className="inline-flex items-center gap-2 rounded-full border border-black/35 bg-white/35 px-5 py-3 text-sm font-bold text-black transition hover:bg-white/60"
+            className="inline-flex items-center gap-2 rounded-full border border-black/25 bg-[#e9faef] px-5 py-3 text-sm font-semibold text-black transition hover:bg-white"
           >
             <Shuffle className="h-4 w-4" aria-hidden="true" />
             Shuffle
@@ -189,7 +187,7 @@ export function QuickMix() {
           <p className="text-xs font-semibold uppercase tracking-wider text-black/55">
             {isPlaying ? "Now playing" : "Ready to play"}
           </p>
-          <p className="truncate font-bold">{currentSong.song.title}</p>
+          <p className="truncate font-semibold">{currentSong.song.title}</p>
           <p className="truncate text-black/65">{currentSong.artist.name}</p>
         </div>
       </div>
@@ -209,7 +207,7 @@ export function MiniPlayer() {
   } = useHomePlayer();
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#181818]/95 px-3 py-3 text-white shadow-[0_-8px_24px_rgb(0_0_0_/_25%)] backdrop-blur-md sm:px-6">
+    <div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#181818] px-3 py-3 text-white shadow-[0_-8px_24px_rgb(0_0_0_/_25%)] sm:px-6">
       <div className="mx-auto flex max-w-[1440px] items-center gap-3 sm:gap-5">
         <Image
           className="h-12 w-12 shrink-0 rounded-md object-cover sm:h-14 sm:w-14"
@@ -223,7 +221,7 @@ export function MiniPlayer() {
         <div className="min-w-0 flex-1">
           <Link
             href={`/artistprofile/${currentSong.artist.slug}`}
-            className="block truncate text-sm font-bold hover:underline"
+            className="block truncate text-sm font-semibold hover:underline"
           >
             {currentSong.song.title}
           </Link>

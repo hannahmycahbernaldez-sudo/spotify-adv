@@ -4,8 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { X } from "lucide-react";
-import { createSession } from "../utils/auth";
+import { Check, X } from "lucide-react";
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -15,6 +14,7 @@ export default function Signup() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
+  const [successMessage, setSuccessMessage] = useState("");
 
   const handleSubmit = (event) => {
     event.preventDefault();
@@ -34,12 +34,11 @@ export default function Signup() {
       return;
     }
 
-    createSession({
-      displayName: displayName.trim(),
-      email: email.trim(),
-      provider: "email",
-    });
-    router.push("/home");
+    setError("");
+    setDisplayName("");
+    setEmail("");
+    setPassword("");
+    setSuccessMessage("Your account was created successfully.");
   };
 
   return (
@@ -58,10 +57,10 @@ export default function Signup() {
           <Image src="/spotify.png" alt="Spotify" width={40} height={40} className="h-10 w-10" />
         </div>
 
-        <h1 className="mb-8 text-center text-4xl font-bold">Create your account</h1>
+        <h1 className="mb-8 text-center text-3xl font-semibold leading-tight sm:text-4xl">Create your account</h1>
 
         <form onSubmit={handleSubmit} noValidate>
-          <label htmlFor="display-name" className="mb-2 block text-sm font-bold">
+          <label htmlFor="display-name" className="mb-2 block text-sm font-semibold">
             Display name
           </label>
           <input
@@ -77,7 +76,7 @@ export default function Signup() {
             className="mb-5 w-full rounded-md border border-gray-500 bg-transparent px-3 py-3 outline-none transition focus:border-white focus:ring-2 focus:ring-white"
           />
 
-          <label htmlFor="signup-email" className="mb-2 block text-sm font-bold">
+          <label htmlFor="signup-email" className="mb-2 block text-sm font-semibold">
             Email
           </label>
           <input
@@ -95,7 +94,7 @@ export default function Signup() {
             className="mb-2 w-full rounded-md border border-gray-500 bg-transparent px-3 py-3 outline-none transition focus:border-white focus:ring-2 focus:ring-white"
           />
 
-          <label htmlFor="signup-password" className="mb-2 block text-sm font-bold">
+          <label htmlFor="signup-password" className="mb-2 block text-sm font-semibold">
             Password
           </label>
           <input
@@ -122,7 +121,7 @@ export default function Signup() {
 
           <button
             type="submit"
-            className="w-full rounded-full bg-green-500 py-3 font-bold text-black transition hover:bg-green-400"
+            className="w-full rounded-full bg-green-500 py-3 font-semibold text-black transition hover:bg-green-400"
           >
             Create account
           </button>
@@ -130,11 +129,37 @@ export default function Signup() {
 
         <p className="mt-8 text-center text-gray-400">
           Already have an account?{" "}
-          <Link href="/login" className="font-bold text-white hover:underline">
+          <Link href="/login" className="font-semibold text-white hover:underline">
             Log in
           </Link>
         </p>
       </div>
+
+      {successMessage && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-4"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="signup-success-title"
+        >
+          <div className="w-full max-w-sm rounded-2xl bg-[#242424] p-6 text-center shadow-2xl">
+            <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-green-500 text-black">
+              <Check aria-hidden="true" className="h-6 w-6" />
+            </div>
+            <h2 id="signup-success-title" className="text-xl font-semibold">
+              Account created successfully!
+            </h2>
+            <p className="mt-2 text-sm text-gray-400">You can now log in to your account.</p>
+            <button
+              type="button"
+              onClick={() => setSuccessMessage("")}
+              className="mt-5 rounded-full bg-white px-6 py-2 font-semibold text-black transition hover:bg-gray-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            >
+              OK
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

@@ -4,13 +4,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { Download, Home, Search } from "lucide-react";
+import { Download, Home, Menu, Search, X } from "lucide-react";
 import { clearSession, isLoggedIn } from "../utils/auth";
 
 export default function Navbar() {
   const router = useRouter();
   const [loggedIn, setLoggedIn] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const timeoutId = window.setTimeout(() => {
@@ -23,6 +24,7 @@ export default function Navbar() {
   const handleLogout = () => {
     clearSession();
     setLoggedIn(false);
+    setMobileMenuOpen(false);
     router.replace("/");
   };
 
@@ -30,13 +32,19 @@ export default function Navbar() {
     event.preventDefault();
     const query = searchQuery.trim();
 
-    router.push(query ? `/artists?search=${encodeURIComponent(query)}` : "/artists");
+    router.push(
+      query ? `/artists?search=${encodeURIComponent(query)}` : "/artists",
+    );
   };
 
   return (
     <nav className="flex h-[72px] shrink-0 items-center justify-between gap-4 bg-black pl-8 pr-2 text-white">
       <div className="flex min-w-0 flex-1 items-center">
-        <Link href="/" aria-label="Spotify home" className="mr-6 shrink-0">
+        <Link
+          href={loggedIn ? "/home" : "/"}
+          aria-label="Spotify home"
+          className="mr-6 shrink-0"
+        >
           <Image
             src="/spotify.png"
             alt="Spotify logo"
@@ -48,7 +56,7 @@ export default function Navbar() {
         </Link>
 
         <Link
-          href="/"
+          href={loggedIn ? "/home" : "/"}
           aria-label="Home"
           className="flex h-[52px] w-[52px] shrink-0 items-center justify-center rounded-full bg-[#1f1f1f] hover:bg-[#2a2a2a]"
         >
@@ -88,7 +96,7 @@ export default function Navbar() {
         </form>
       </div>
 
-      <div className="hidden shrink-0 items-center gap-[21px] text-base font-bold text-gray-300 xl:flex">
+      <div className="hidden shrink-0 items-center gap-[21px] text-base font-semibold text-gray-300 xl:flex">
         <Link href="/premium" className="hover:text-white">
           Premium
         </Link>
@@ -101,7 +109,10 @@ export default function Navbar() {
 
         <div className="h-6 border-l border-gray-500" />
 
-        <Link href="/download" className="flex items-center gap-2 hover:text-white">
+        <Link
+          href="/download"
+          className="flex items-center gap-2 hover:text-white"
+        >
           <Download aria-hidden="true" className="h-4 w-4" />
           Install App
         </Link>
@@ -127,6 +138,75 @@ export default function Navbar() {
           >
             Log in
           </Link>
+        )}
+      </div>
+
+      <div className="relative xl:hidden">
+        <button
+          type="button"
+          onClick={() => setMobileMenuOpen((open) => !open)}
+          aria-expanded={mobileMenuOpen}
+          aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+          className="flex h-11 w-11 items-center justify-center rounded-full bg-[#1f1f1f] text-gray-200 transition hover:bg-[#2a2a2a] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+        >
+          {mobileMenuOpen ? (
+            <X aria-hidden="true" className="h-5 w-5" />
+          ) : (
+            <Menu aria-hidden="true" className="h-5 w-5" />
+          )}
+        </button>
+
+        {mobileMenuOpen && (
+          <div className="absolute right-0 top-14 z-50 w-52 rounded-xl border border-white/10 bg-[#242424] p-2 text-sm text-white shadow-xl">
+            <Link
+              href="/premium"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block rounded-lg px-3 py-2.5 font-semibold hover:bg-[#333333]"
+            >
+              Premium
+            </Link>
+            <Link
+              href="/support"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block rounded-lg px-3 py-2.5 font-semibold hover:bg-[#333333]"
+            >
+              Support
+            </Link>
+            <Link
+              href="/download"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block rounded-lg px-3 py-2.5 font-semibold hover:bg-[#333333]"
+            >
+              Download
+            </Link>
+            <div className="my-2 border-t border-white/10" />
+            {loggedIn ? (
+              <button
+                type="button"
+                onClick={handleLogout}
+                className="block w-full rounded-lg px-3 py-2.5 text-left font-semibold text-red-200 hover:bg-red-950/40"
+              >
+                Log out
+              </button>
+            ) : (
+              <>
+                <Link
+                  href="/signup"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block rounded-lg px-3 py-2.5 font-semibold hover:bg-[#333333]"
+                >
+                  Sign up
+                </Link>
+                <Link
+                  href="/login"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="mt-1 block rounded-lg bg-white px-3 py-2.5 text-center font-semibold text-black hover:bg-gray-200"
+                >
+                  Log in
+                </Link>
+              </>
+            )}
+          </div>
         )}
       </div>
     </nav>

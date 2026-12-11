@@ -83,7 +83,7 @@ function ArtistProfileContent({ artist }) {
           <Link
             href="/home"
             onClick={handleBackHome}
-            className="mb-4 ml-[clamp(1.5rem,5vw,4rem)] mt-5 inline-flex items-center rounded-full bg-[#242424] px-4 py-2 text-sm font-bold text-[#b3b3b3] transition-[background,color,transform] hover:scale-105 hover:bg-[#333333] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="mb-4 ml-[clamp(1.5rem,5vw,4rem)] mt-5 inline-flex items-center rounded-full bg-[#242424] px-4 py-2 text-sm font-semibold text-[#b3b3b3] transition-[background,color,transform] hover:scale-105 hover:bg-[#333333] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             ← Back to home
           </Link>
@@ -108,7 +108,7 @@ function ArtistProfileContent({ artist }) {
             </div>
 
             <div className="relative z-10 min-w-0">
-              <p className="mb-[0.65rem] flex items-center gap-[0.45rem] text-sm font-bold text-white">
+              <p className="mb-[0.65rem] flex items-center gap-[0.45rem] text-sm font-semibold text-white">
                 <span
                   className="inline-flex h-[1.15rem] w-[1.15rem] items-center justify-center rounded-full bg-[#2d8cff] text-[0.7rem]"
                   aria-hidden="true"
@@ -118,7 +118,7 @@ function ArtistProfileContent({ artist }) {
                 Verified artist
               </p>
 
-              <h1 className="m-0 break-words text-[clamp(2.5rem,6vw,5rem)] font-black leading-[0.98] tracking-[-0.055em] text-white">
+              <h1 className="m-0 break-words text-[clamp(2.5rem,6vw,5rem)] font-semibold leading-[0.98] tracking-[-0.055em] text-white">
                 <Link
                   className="text-inherit no-underline hover:underline hover:decoration-[0.08em] hover:underline-offset-[0.12em]"
                   href={`/artistprofile/${artist.slug}`}
@@ -133,7 +133,7 @@ function ArtistProfileContent({ artist }) {
               <div className="mt-7 flex flex-wrap items-center gap-3 max-[420px]:gap-2">
                 <button
                   type="button"
-                  className="inline-flex h-12 items-center gap-2 rounded-full bg-[#1ed760] px-5 text-sm font-bold text-black transition-transform duration-150 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                  className="inline-flex h-12 items-center gap-2 rounded-full bg-[#1ed760] px-5 text-sm font-semibold text-black transition-transform duration-150 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                   onClick={() => toggleSong(artist, topSong)}
                 >
                   {isArtistPlaying ? (
@@ -147,7 +147,7 @@ function ArtistProfileContent({ artist }) {
                 <button
                   type="button"
                   aria-pressed={isFollowing}
-                  className={`inline-flex h-12 items-center rounded-full border px-5 text-sm font-bold transition-[background,border-color,color,transform] duration-150 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${isFollowing ? "border-[#1ed760] bg-[#1ed760]/10 text-[#1ed760]" : "border-white/25 bg-[#242424] text-white hover:bg-[#333333]"}`}
+                  className={`inline-flex h-12 items-center rounded-full border px-5 text-sm font-semibold transition-[background,border-color,color,transform] duration-150 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${isFollowing ? "border-[#1ed760] bg-[#1ed760]/10 text-[#1ed760]" : "border-white/25 bg-[#242424] text-white hover:bg-[#333333]"}`}
                   onClick={() => setIsFollowing((following) => !following)}
                 >
                   {isFollowing ? "Following" : "Follow"}
@@ -167,7 +167,7 @@ function ArtistProfileContent({ artist }) {
           </section>
 
           <section className="px-[clamp(1.5rem,5vw,4rem)] pb-2 pt-9 max-[700px]:pt-8">
-            <h2 className="m-0 mb-4 text-2xl font-extrabold text-white">
+            <h2 className="m-0 mb-4 text-2xl font-semibold leading-tight text-white">
               Popular
             </h2>
 
@@ -201,7 +201,7 @@ function ArtistProfileContent({ artist }) {
                       unoptimized={song.image.startsWith("http")}
                     />
                     <div className="grid min-w-0 gap-1">
-                      <span className="truncate text-[0.95rem] font-bold text-white">
+                      <span className="truncate text-[0.95rem] font-semibold text-white">
                         {song.title}
                       </span>
                       <Link
@@ -241,13 +241,13 @@ function ArtistProfileContent({ artist }) {
           </section>
 
           <section className="px-[clamp(1.5rem,5vw,4rem)] pb-2 pt-10 max-[700px]:pt-8">
-            <h2 className="m-0 mb-4 text-2xl font-extrabold text-white">
+            <h2 className="m-0 mb-4 text-2xl font-semibold leading-tight text-white">
               Discography
             </h2>
 
             <div className="grid grid-cols-2 gap-8 max-[700px]:grid-cols-1">
               <div>
-                <h3 className="m-0 mb-[0.9rem] text-[1.125rem] font-extrabold text-white">
+                <h3 className="m-0 mb-[0.9rem] text-[1.125rem] font-semibold text-white">
                   Albums
                 </h3>
                 {artist.discography.albums.length > 0 ? (
@@ -265,10 +265,10 @@ function ArtistProfileContent({ artist }) {
                           height={300}
                           unoptimized={item.image.startsWith("http")}
                         />
-                        <p className="mb-1 mt-[0.7rem] text-xs font-bold text-[#b3b3b3]">
+                        <p className="mb-1 mt-[0.7rem] text-xs font-semibold text-[#b3b3b3]">
                           {item.type}
                         </p>
-                        <h4 className="truncate text-[0.9rem] font-bold text-white">
+                        <h4 className="truncate text-[0.9rem] font-semibold text-white">
                           {item.title}
                         </h4>
                         <p className="mt-[0.3rem] text-[0.8rem] text-[#b3b3b3]">
@@ -285,7 +285,7 @@ function ArtistProfileContent({ artist }) {
               </div>
 
               <div>
-                <h3 className="m-0 mb-[0.9rem] text-[1.125rem] font-extrabold text-white">
+                <h3 className="m-0 mb-[0.9rem] text-[1.125rem] font-semibold text-white">
                   Singles
                 </h3>
                 {artist.discography.singles.length > 0 ? (
@@ -303,10 +303,10 @@ function ArtistProfileContent({ artist }) {
                           height={300}
                           unoptimized={item.image.startsWith("http")}
                         />
-                        <p className="mb-1 mt-[0.7rem] text-xs font-bold text-[#b3b3b3]">
+                        <p className="mb-1 mt-[0.7rem] text-xs font-semibold text-[#b3b3b3]">
                           {item.type}
                         </p>
-                        <h4 className="truncate text-[0.9rem] font-bold text-white">
+                        <h4 className="truncate text-[0.9rem] font-semibold text-white">
                           {item.title}
                         </h4>
                         <p className="mt-[0.3rem] text-[0.8rem] text-[#b3b3b3]">
@@ -325,7 +325,7 @@ function ArtistProfileContent({ artist }) {
           </section>
 
           <section className="px-[clamp(1.5rem,5vw,4rem)] pb-14 pt-10 max-[700px]:pt-8">
-            <h2 className="m-0 mb-4 text-2xl font-extrabold text-white">
+            <h2 className="m-0 mb-4 text-2xl font-semibold leading-tight text-white">
               About
             </h2>
             <div className="grid grid-cols-[minmax(0,1fr)_minmax(12rem,18rem)] gap-8 rounded-lg bg-[#181818] p-6 max-[700px]:grid-cols-1 max-[420px]:p-5">
@@ -334,18 +334,18 @@ function ArtistProfileContent({ artist }) {
               </p>
               <div className="grid content-center gap-3 border-l border-[#3b3b3b] pl-6 max-[700px]:border-l-0 max-[700px]:border-t max-[700px]:pl-0 max-[700px]:pt-4">
                 <div>
-                  <p className="m-0 text-xs font-bold uppercase tracking-[0.08em] text-[#b3b3b3]">
+                  <p className="m-0 text-xs font-semibold uppercase tracking-[0.08em] text-[#b3b3b3]">
                     Monthly listeners
                   </p>
-                  <p className="mt-[0.2rem] text-xl font-extrabold text-white">
+                  <p className="mt-[0.2rem] text-xl font-semibold text-white">
                     {artist.monthlyListeners}
                   </p>
                 </div>
                 <div>
-                  <p className="m-0 text-xs font-bold uppercase tracking-[0.08em] text-[#b3b3b3]">
+                  <p className="m-0 text-xs font-semibold uppercase tracking-[0.08em] text-[#b3b3b3]">
                     Top track
                   </p>
-                  <p className="mt-[0.2rem] text-xl font-extrabold text-white">
+                  <p className="mt-[0.2rem] text-xl font-semibold text-white">
                     {artist.popularSongs[0].title}
                   </p>
                 </div>

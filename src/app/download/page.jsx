@@ -43,8 +43,8 @@ export default function DownloadPage() {
       <section className="relative grid min-h-[430px] place-items-center overflow-hidden bg-[url('/ariana.png')] bg-cover bg-[center_42%] text-center text-white max-[640px]:min-h-[390px] max-[640px]:bg-[position:47%_center]">
         <div className="absolute inset-0 bg-black/55" aria-hidden="true" />
         <div className="relative z-10 max-w-[700px] px-6 py-16 max-[640px]:px-[18px] max-[640px]:py-12">
-          <p className="mb-2.5 text-xs font-bold uppercase tracking-[0.13em] text-[#b7f5cb]">Your music, everywhere</p>
-          <h1 className="m-0 text-[clamp(36px,5vw,54px)] font-extrabold tracking-[-0.04em]">Download Spotify</h1>
+          <p className="mb-2.5 text-xs font-semibold uppercase tracking-[0.13em] text-[#b7f5cb]">Your music, everywhere</p>
+          <h1 className="m-0 text-[clamp(36px,5vw,54px)] font-semibold leading-tight tracking-[-0.04em]">Download Spotify</h1>
           <p className="my-3 mb-[26px] text-[clamp(16px,2vw,20px)] font-semibold">
             Play millions of songs and podcasts on your device.
           </p>
@@ -76,7 +76,7 @@ export default function DownloadPage() {
         id="download-options"
       >
         <div>
-          <h2 className="mb-2 text-[22px] tracking-[-0.03em]">Listen on mobile and tablet, too</h2>
+          <h2 className="mb-2 text-[22px] font-semibold leading-tight tracking-[-0.03em]">Listen on mobile and tablet, too</h2>
           <p className="text-[14px] text-[#4b4b4b]">Take your favorite music and podcasts with you, wherever you go.</p>
         </div>
         <div className="flex flex-wrap justify-center gap-3">
@@ -96,12 +96,12 @@ export default function DownloadPage() {
       </section>
 
       <section
-        className="flex min-h-[270px] items-center justify-between gap-8 overflow-hidden bg-gradient-to-br from-[#5412ee] via-[#3211b9] to-[#20058b] px-6 py-9 text-white min-[641px]:px-[10vw] max-[640px]:min-h-[350px] max-[640px]:flex-col max-[640px]:items-start max-[640px]:justify-center max-[640px]:gap-6"
+        className="flex min-h-[270px] items-center justify-between gap-8 overflow-hidden bg-[#352080] px-6 py-9 text-white min-[641px]:px-[10vw] max-[640px]:min-h-[350px] max-[640px]:flex-col max-[640px]:items-start max-[640px]:justify-center max-[640px]:gap-6"
         aria-label="Your music on every device"
       >
         <div className="max-w-[430px]">
-          <p className="mb-2.5 text-xs font-bold uppercase tracking-[0.13em] text-[#b7f5cb]">Made for your day</p>
-          <h2 className="mb-3 text-[clamp(27px,4vw,42px)] leading-[1.05] tracking-[-0.04em]">Good music goes wherever you go.</h2>
+          <p className="mb-2.5 text-xs font-semibold uppercase tracking-[0.13em] text-[#b7f5cb]">Made for your day</p>
+          <h2 className="mb-3 text-[clamp(27px,4vw,42px)] font-semibold leading-[1.05] tracking-[-0.04em]">Good music goes wherever you go.</h2>
           <p className="text-[15px] text-[#e4d9ff]">Find your next favorite and bring your playlists along.</p>
         </div>
         <div className="flex shrink-0 items-center gap-3.5 -rotate-[7deg] self-center" aria-hidden="true">

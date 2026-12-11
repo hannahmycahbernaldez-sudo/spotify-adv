@@ -39,28 +39,28 @@ export default function ForgotPassword() {
       <div className="w-full max-w-sm">
         {submitted ? (
           <>
-            <h1 className="mb-4 text-center text-4xl font-bold">Check your inbox</h1>
+            <h1 className="mb-4 text-center text-3xl font-semibold leading-tight sm:text-4xl">Check your inbox</h1>
             <p className="text-center leading-6 text-gray-400">
               If an account exists for {email.trim()}, you&apos;ll receive a link to reset
               your password.
             </p>
             <Link
               href="/login"
-              className="mt-8 block w-full rounded-full bg-green-500 py-3 text-center font-bold text-black hover:bg-green-400"
+              className="mt-8 block w-full rounded-full bg-green-500 py-3 text-center font-semibold text-black hover:bg-green-400"
             >
               Return to login
             </Link>
           </>
         ) : (
           <>
-            <h1 className="mb-3 text-center text-4xl font-bold">Reset your password</h1>
+            <h1 className="mb-3 text-center text-3xl font-semibold leading-tight sm:text-4xl">Reset your password</h1>
             <p className="mb-8 text-center text-sm leading-5 text-gray-400">
               Enter the email address connected to your account and we&apos;ll send you a
               reset link.
             </p>
 
             <form onSubmit={handleSubmit} noValidate>
-              <label htmlFor="recovery-email" className="mb-2 block text-sm font-bold">
+              <label htmlFor="recovery-email" className="mb-2 block text-sm font-semibold">
                 Email
               </label>
               <input
@@ -92,13 +92,13 @@ export default function ForgotPassword() {
 
               <button
                 type="submit"
-                className="w-full rounded-full bg-green-500 py-3 font-bold text-black hover:bg-green-400"
+                className="w-full rounded-full bg-green-500 py-3 font-semibold text-black hover:bg-green-400"
               >
                 Send reset link
               </button>
             </form>
 
-            <Link href="/login" className="mt-8 block text-center font-bold hover:underline">
+            <Link href="/login" className="mt-8 block text-center font-semibold hover:underline">
               Back to login
             </Link>
           </>

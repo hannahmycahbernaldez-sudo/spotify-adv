@@ -61,7 +61,7 @@ export default function ArtistGrid({ artists = allArtists, layout = "grid" }) {
             <Link
               href={artistHref}
               onClick={handleArtistClick}
-              className="block truncate font-bold hover:underline"
+              className="block truncate font-semibold hover:underline"
             >
               {artist.name}
             </Link>

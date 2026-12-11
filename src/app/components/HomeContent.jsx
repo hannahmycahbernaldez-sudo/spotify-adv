@@ -40,7 +40,7 @@ export default function HomeContent() {
 
       <section className="mb-12">
         <div className="mb-5">
-          <h2 className="text-2xl font-bold">
+          <h2 className="text-2xl font-semibold tracking-tight">
             Popular Artists
           </h2>
         </div>
