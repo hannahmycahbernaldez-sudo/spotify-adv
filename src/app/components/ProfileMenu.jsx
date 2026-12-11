@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -79,6 +80,7 @@ export default function ProfileMenu() {
   };
 
   const initials = getInitials(profile.displayName);
+
   const providerLabel = profile.provider
     ? `${profile.provider[0].toUpperCase()}${profile.provider.slice(1)} account`
     : "Spotify account";
@@ -87,21 +89,32 @@ export default function ProfileMenu() {
     <div ref={menuRef} className="relative z-30 shrink-0">
       <button
         type="button"
-        onClick={() => setOpen((isOpen) => !isOpen)}
-        className="flex items-center gap-2 rounded-full bg-[#242424] p-1 pr-3 text-white transition hover:bg-[#333333] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+        onClick={() => {
+          if (!profile.loggedIn) {
+            router.push("/login");
+            return;
+          }
+
+          setOpen((isOpen) => !isOpen);
+        }}
+        className="flex max-w-[35vw] items-center gap-2 rounded-full bg-[#242424] p-1 pl-3 text-white transition hover:bg-[#333333] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
         aria-label="Open profile menu"
         aria-expanded={open}
         aria-haspopup="menu"
       >
-        <span className="grid h-10 w-10 place-items-center rounded-full bg-linear-to-br from-green-400 to-green-700 text-sm font-extrabold text-black">
+        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-linear-to-br from-green-400 to-green-700 text-sm font-extrabold text-black">
           {initials}
         </span>
-        <span className="hidden max-w-28 truncate text-sm font-bold sm:block">
+
+        <span className="min-w-0 truncate whitespace-nowrap text-sm font-bold">
           {profile.displayName}
         </span>
+
         <ChevronDown
           aria-hidden="true"
-          className={`h-4 w-4 transition-transform ${open ? "rotate-180" : ""}`}
+          className={`h-4 w-4 shrink-0 transition-transform ${
+            open ? "rotate-180" : ""
+          }`}
         />
       </button>
 
@@ -115,6 +128,7 @@ export default function ProfileMenu() {
             <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-linear-to-br from-green-400 to-green-700 font-extrabold text-black">
               {initials}
             </span>
+
             <div className="min-w-0">
               <p className="truncate font-bold">{profile.displayName}</p>
               <p className="truncate text-xs text-gray-400">
@@ -134,6 +148,7 @@ export default function ProfileMenu() {
             <Crown aria-hidden="true" className="h-4 w-4" />
             Premium plan
           </Link>
+
           <Link
             href="/support"
             onClick={() => setOpen(false)}
