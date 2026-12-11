@@ -14,7 +14,7 @@ export default function PopularArtists() {
 
         <button
           type="button"
-          onClick={() => router.push("/login")}
+          onClick={() => router.push("/artists")}
           className="shrink-0 text-sm font-bold text-gray-400 hover:text-white"
         >
           Show all

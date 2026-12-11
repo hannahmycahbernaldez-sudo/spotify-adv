@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { X } from "lucide-react";
@@ -48,7 +49,7 @@ export default function Signup() {
 
       <div className="w-full max-w-sm">
         <div className="mb-8 flex justify-center">
-          <img src="/spotify.png" alt="Spotify" className="h-10 w-10" />
+          <Image src="/spotify.png" alt="Spotify" width={40} height={40} className="h-10 w-10" />
         </div>
 
         <h1 className="mb-8 text-center text-4xl font-bold">Create your account</h1>

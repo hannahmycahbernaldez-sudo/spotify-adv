@@ -10,6 +10,7 @@ import { clearSession, isLoggedIn } from "../utils/auth";
 export default function Navbar() {
   const router = useRouter();
   const [loggedIn, setLoggedIn] = useState(false);
+  const [searchQuery, setSearchQuery] = useState("");
 
   useEffect(() => {
     const timeoutId = window.setTimeout(() => {
@@ -23,6 +24,13 @@ export default function Navbar() {
     clearSession();
     setLoggedIn(false);
     router.replace("/");
+  };
+
+  const handleSearchSubmit = (event) => {
+    event.preventDefault();
+    const query = searchQuery.trim();
+
+    router.push(query ? `/artists?search=${encodeURIComponent(query)}` : "/artists");
   };
 
   return (
@@ -47,7 +55,11 @@ export default function Navbar() {
           <Home aria-hidden="true" className="h-6 w-6" />
         </Link>
 
-        <div className="ml-2 flex h-[52px] min-w-0 max-w-[500px] flex-1 items-center rounded-full bg-[#1f1f1f] px-4 hover:bg-[#2a2a2a]">
+        <form
+          onSubmit={handleSearchSubmit}
+          role="search"
+          className="ml-2 flex h-[52px] min-w-0 max-w-[500px] flex-1 items-center rounded-full bg-[#1f1f1f] px-4 hover:bg-[#2a2a2a]"
+        >
           <Search
             aria-hidden="true"
             className="mr-3 h-5 w-5 shrink-0 text-gray-400"
@@ -56,6 +68,8 @@ export default function Navbar() {
             type="text"
             placeholder="What do you want to play?"
             aria-label="Search music"
+            value={searchQuery}
+            onChange={(event) => setSearchQuery(event.target.value)}
             className="min-w-0 w-full bg-transparent text-white outline-none placeholder:text-gray-300"
           />
           <span
@@ -71,7 +85,7 @@ export default function Navbar() {
               <path d="M7 7.5 8.5 5h7L17 7.5M9 12h6" />
             </svg>
           </span>
-        </div>
+        </form>
       </div>
 
       <div className="hidden shrink-0 items-center gap-[21px] text-base font-bold text-gray-300 xl:flex">
@@ -87,10 +101,10 @@ export default function Navbar() {
 
         <div className="h-6 border-l border-gray-500" />
 
-        <button type="button" className="flex items-center gap-2 hover:text-white">
+        <Link href="/download" className="flex items-center gap-2 hover:text-white">
           <Download aria-hidden="true" className="h-4 w-4" />
           Install App
-        </button>
+        </Link>
 
         {!loggedIn && (
           <Link href="/signup" className="hover:text-white">

@@ -1,14 +1,37 @@
 
 "use client";
 
-import { useRouter } from "next/navigation";
+import { Suspense } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
 import ArtistGrid from "../components/ArtistGrid";
 import Navbar from "../components/Navbar";
 import Sidebar from "../components/Sidebar";
 import { allArtists } from "../artistprofile/artistData";
 
 export default function ArtistsPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="flex min-h-screen items-center justify-center bg-black text-gray-400">
+          Loading artists...
+        </div>
+      }
+    >
+      <ArtistsDirectory />
+    </Suspense>
+  );
+}
+
+function ArtistsDirectory() {
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const searchTerm = (searchParams.get("search") || "").trim();
+
+  const filteredArtists = searchTerm
+    ? allArtists.filter((artist) =>
+        `${artist.name} ${artist.slug}`.toLowerCase().includes(searchTerm.toLowerCase()),
+      )
+    : allArtists;
 
   return (
     <div className="flex min-h-screen flex-col bg-black">
@@ -20,7 +43,7 @@ export default function ArtistsPage() {
         <main className="min-w-0 flex-1 overflow-auto rounded-lg bg-[#121212] p-6 text-white">
           <button
             type="button"
-            onClick={() => router.push("/home")}
+            onClick={() => router.push("/")}
             className="text-sm font-bold text-gray-400 hover:text-white"
           >
             ← Back to home
@@ -36,11 +59,19 @@ export default function ArtistsPage() {
             </h1>
 
             <p className="mt-2 text-gray-400">
-              Browse all {allArtists.length} artists available in Spotify Clone.
+              {searchTerm
+                ? `Showing ${filteredArtists.length} result${filteredArtists.length === 1 ? "" : "s"} for “${searchTerm}”.`
+                : `Browse all ${allArtists.length} artists available in Spotify Clone.`}
             </p>
           </div>
 
-          <ArtistGrid artists={allArtists} />
+          {filteredArtists.length > 0 ? (
+            <ArtistGrid artists={filteredArtists} />
+          ) : (
+            <p className="rounded-lg bg-[#242424] p-6 text-gray-400">
+              No artists match your search.
+            </p>
+          )}
         </main>
       </div>
     </div>
