@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, CircleHelp, Headphones, Laptop, UserRound } from "lucide-react";
+import AuthAwareHomeLink from "../components/AuthAwareHomeLink";
 import PublicNavbar from "../components/PublicNavbar";
 
 const topics = [
@@ -21,7 +22,7 @@ const topics = [
     title: "Listening help",
     description: "Find your way around music, playlists, and podcasts.",
     icon: Headphones,
-    href: "/",
+    authAwareHome: true,
     linkText: "Browse Spotify",
   },
 ];
@@ -72,7 +73,7 @@ export default function SupportPage() {
         </div>
 
         <div className="grid grid-cols-1 gap-4 min-[701px]:grid-cols-3">
-          {topics.map(({ title, description, icon: Icon, href, linkText }) => (
+          {topics.map(({ title, description, icon: Icon, href, authAwareHome, linkText }) => (
             <article
               className="flex min-h-[215px] flex-col items-start rounded-xl border border-[#303030] bg-[#1d1d1d] p-[22px] shadow-[0_4px_14px_rgb(0_0_0_/_18%)] max-[700px]:min-h-[190px]"
               key={title}
@@ -82,12 +83,20 @@ export default function SupportPage() {
               </span>
               <h3 className="mb-1.5 mt-4 text-[17px]">{title}</h3>
               <p className="mb-[18px] text-[13px] leading-[1.55] text-[#b3b3b3]">{description}</p>
-              <Link
-                className="mt-auto inline-flex items-center gap-[5px] text-[13px] font-semibold text-[#1ed760] no-underline hover:underline"
-                href={href}
-              >
-                {linkText}<ArrowUpRight className="h-[15px] w-[15px]" aria-hidden="true" />
-              </Link>
+              {authAwareHome ? (
+                <AuthAwareHomeLink
+                  className="mt-auto inline-flex items-center gap-[5px] text-[13px] font-semibold text-[#1ed760] no-underline hover:underline"
+                >
+                  {linkText}<ArrowUpRight className="h-[15px] w-[15px]" aria-hidden="true" />
+                </AuthAwareHomeLink>
+              ) : (
+                <Link
+                  className="mt-auto inline-flex items-center gap-[5px] text-[13px] font-semibold text-[#1ed760] no-underline hover:underline"
+                  href={href}
+                >
+                  {linkText}<ArrowUpRight className="h-[15px] w-[15px]" aria-hidden="true" />
+                </Link>
+              )}
             </article>
           ))}
         </div>
